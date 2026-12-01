@@ -1,0 +1,852 @@
+{
+  "_note": "Priority cities: each gets a page for every topic in topics.json. Local Context text is built from these fields in generate.py (local_context).",
+  "cities": [
+    {
+      "slug": "beachwood",
+      "name": "Beachwood",
+      "full_name": "Beachwood, Ohio",
+      "home_era": "1950s through 1980s, with newer infill into the 2000s",
+      "streets": [
+        "Cedar Road",
+        "Fairmount Boulevard",
+        "South Park Boulevard"
+      ],
+      "architectural_styles": [
+        "brick Colonials",
+        "Tudor Revivals",
+        "ranches"
+      ],
+      "commercial_anchor": "Beachwood Community Center",
+      "wooded": true,
+      "specialty_style": "brick Colonials",
+      "roofing_concerns": [
+        "Mature tree canopy along Cedar, Fairmount, and South Park drops debris into valleys and gutters year-round, requiring proper gutter sizing and often gutter guards on tree-heavy lots.",
+        "Tudor and Colonial homes have steeper pitches and more complex multi-pitch rooflines with intersecting valleys, dormers, and chimney transitions that require experienced flashing work."
+      ]
+    },
+    {
+      "slug": "bedford",
+      "name": "Bedford",
+      "full_name": "Bedford, Ohio",
+      "home_era": "1900s through the 1950s in the historic core, 1950s-70s on the edges",
+      "streets": [
+        "Broadway Avenue",
+        "Northfield Road",
+        "Solon Road"
+      ],
+      "architectural_styles": [
+        "century homes (early 1900s)",
+        "1920s-40s colonials and bungalows",
+        "1950s-70s ranches and capes"
+      ],
+      "commercial_anchor": "Bedford Historic District",
+      "wooded": false,
+      "specialty_style": "1920s-40s colonials and bungalows",
+      "roofing_concerns": [
+        "Bedford's historic district along Broadway has true century homes — original wood-shake roofs that were re-roofed multiple times mean tear-offs frequently expose damaged sheathing and original framing that needs evaluation.",
+        "The newer 1950s-70s housing on the edges has standard mid-century concerns but is generally simpler work."
+      ]
+    },
+    {
+      "slug": "bedford-heights",
+      "name": "Bedford Heights",
+      "full_name": "Bedford Heights, Ohio",
+      "home_era": "1950s through the 1980s",
+      "streets": [
+        "Northfield Road",
+        "Solon Road",
+        "Rockside Road"
+      ],
+      "architectural_styles": [
+        "mid-century ranches and split-levels",
+        "1970s colonials",
+        "light industrial flat-roof buildings"
+      ],
+      "commercial_anchor": null,
+      "wooded": false,
+      "specialty_style": "1970s colonials",
+      "roofing_concerns": [
+        "Bedford Heights has a meaningful share of light industrial property along Northfield and Rockside — flat TPO and EPDM systems on warehouse and small-manufacturing buildings make up a significant portion of our work here, alongside the residential ranches and split-levels.",
+        "The mid-century split-levels off Solon Road have the multi-elevation rooflines that need ice-and-water shield at every transition, the same pattern we see throughout the southeast Cuyahoga suburbs."
+      ]
+    },
+    {
+      "slug": "bentleyville",
+      "name": "Bentleyville",
+      "full_name": "Bentleyville, Ohio",
+      "home_era": "1950s through 1990s with newer infill on larger parcels",
+      "streets": [
+        "Chagrin River Road",
+        "South Chagrin Boulevard",
+        "Solon Road"
+      ],
+      "architectural_styles": [
+        "custom contemporaries",
+        "ranch on acreage",
+        "tudor and colonial estates"
+      ],
+      "commercial_anchor": null,
+      "wooded": true,
+      "specialty_style": "custom contemporaries",
+      "roofing_concerns": [
+        "Bentleyville's tree canopy is thick — properties along Chagrin River Road and Solon Road have heavy oak and maple cover, which means leaf load on gutters is a year-round issue and ice dams form fast where shaded eaves stay frozen.",
+        "Wooded lot setbacks make crane access for tear-offs more involved than typical suburban jobs, and we plan staging accordingly."
+      ]
+    },
+    {
+      "slug": "chagrin-falls",
+      "name": "Chagrin Falls",
+      "full_name": "Chagrin Falls, Ohio",
+      "home_era": "late 1800s through the 1960s, with continued infill",
+      "streets": [
+        "Main Street",
+        "North Street",
+        "East Washington Street"
+      ],
+      "architectural_styles": [
+        "Victorian",
+        "Greek Revival",
+        "Colonial Revival"
+      ],
+      "commercial_anchor": null,
+      "wooded": true,
+      "specialty_style": "Victorian",
+      "roofing_concerns": [
+        "Many of Chagrin Falls' historic homes have original slate or wood-shake roofs — when these need replacement, matching the historic look while installing a modern long-life system is essential to maintaining property value.",
+        "Steep pitches and complex Victorian rooflines with multiple gables, turrets, and intersecting planes are common — flashing detail makes or breaks these jobs."
+      ]
+    },
+    {
+      "slug": "chesterland",
+      "name": "Chesterland",
+      "full_name": "Chesterland, Ohio",
+      "home_era": "1960s through the 2000s with rural pockets",
+      "streets": [
+        "Mayfield Road",
+        "Wilson Mills Road",
+        "Caves Road"
+      ],
+      "architectural_styles": [
+        "ranches on acreage",
+        "custom contemporaries",
+        "1990s colonials"
+      ],
+      "commercial_anchor": null,
+      "wooded": true,
+      "specialty_style": "custom contemporaries",
+      "roofing_concerns": [
+        "Chesterland sits in Geauga County's snow belt and properties along Mayfield, Wilson Mills, and Caves Road see noticeably more snow load and longer freeze-thaw cycles than Cuyahoga County jobs — ice-and-water shield extending well up from the eaves is mandatory.",
+        "The semi-rural lots have heavy tree cover, which means valley debris and gutter cleanings are bigger ongoing concerns than in dense suburbs."
+      ]
+    },
+    {
+      "slug": "cleveland",
+      "name": "Cleveland",
+      "full_name": "Cleveland, Ohio",
+      "home_era": "1890s through the 1940s in core neighborhoods, with newer infill",
+      "streets": [
+        "Detroit Avenue",
+        "Lorain Avenue",
+        "Pearl Road"
+      ],
+      "architectural_styles": [
+        "century homes (Victorian, Colonial Revival)",
+        "Cleveland double",
+        "American Foursquare"
+      ],
+      "commercial_anchor": null,
+      "wooded": true,
+      "specialty_style": "century homes (Victorian, Colonial Revival)",
+      "roofing_concerns": [
+        "Cleveland's century-old housing stock has been re-roofed multiple times — careful tear-off down to deck (sometimes through 2-3 layers) is needed to deliver a proper long-term roof.",
+        "Cleveland double-deck homes (the iconic two-family configuration) have unique roof geometries with complex flashings around dormers and stairwell additions that require experienced installers."
+      ]
+    },
+    {
+      "slug": "cleveland-heights",
+      "name": "Cleveland Heights",
+      "full_name": "Cleveland Heights, Ohio",
+      "home_era": "1920s through the 1950s",
+      "streets": [
+        "Cedar Road",
+        "Lee Road",
+        "Taylor Road"
+      ],
+      "architectural_styles": [
+        "brick Colonial",
+        "Tudor",
+        "Cape Cod"
+      ],
+      "commercial_anchor": "Coventry Village shopping district",
+      "wooded": false,
+      "specialty_style": "brick Colonial",
+      "roofing_concerns": [
+        "Most original 1920s-era roofs were replaced once in the 1990s-2000s and are now reaching their second 25-30 year cycle — Cleveland Heights is one of the higher-volume residential roofing markets in Cuyahoga County.",
+        "Many brick facades with complex chimneys require careful flashing attention; chimney leaks are a common service call in older Cleveland Heights homes."
+      ]
+    },
+    {
+      "slug": "eastlake",
+      "name": "Eastlake",
+      "full_name": "Eastlake, Ohio",
+      "home_era": "1948 through the 1970s",
+      "streets": [
+        "Lakeshore Boulevard",
+        "Vine Street",
+        "Erie Road"
+      ],
+      "architectural_styles": [
+        "smaller postwar Capes",
+        "ranches",
+        "lake cottages"
+      ],
+      "commercial_anchor": null,
+      "wooded": false,
+      "specialty_style": null,
+      "roofing_concerns": [
+        "Eastlake's housing is mostly smaller postwar styles — incorporated in 1948, the residential building boom hit through the 1960s.",
+        "Proximity to Lake Erie creates heavier wind exposure than inland properties, so we spec heavier underlayment and tighter ridge nailing on lakefront and near-lake jobs."
+      ]
+    },
+    {
+      "slug": "garfield-heights",
+      "name": "Garfield Heights",
+      "full_name": "Garfield Heights, Ohio",
+      "home_era": "1940s through the 1960s, with older 1920s-30s pockets",
+      "streets": [
+        "Granger Road",
+        "Turney Road",
+        "Broadway Avenue"
+      ],
+      "architectural_styles": [
+        "postwar Cape Cods and bungalows",
+        "1920s-30s colonials and tudors near Turney",
+        "postwar ranches"
+      ],
+      "commercial_anchor": null,
+      "wooded": false,
+      "specialty_style": "1920s-30s colonials and tudors near Turney",
+      "roofing_concerns": [
+        "Garfield Heights' housing along Granger and Turney spans 1920s-1960s, so tear-offs vary substantially — the older homes near Turney often have multiple shingle layers over original cedar shake, while the postwar Capes off Granger and Broadway are typically simpler one-or-two-layer tear-offs.",
+        "The 1920s-30s tudors near Turney have steep complex roof geometries with deep eaves and multiple dormers where flashing detail matters most."
+      ]
+    },
+    {
+      "slug": "gates-mills",
+      "name": "Gates Mills",
+      "full_name": "Gates Mills, Ohio",
+      "home_era": "early 1900s through contemporary custom estates",
+      "streets": [
+        "Mayfield Road",
+        "River Road",
+        "Chagrin River Road"
+      ],
+      "architectural_styles": [
+        "Tudor Revival",
+        "English country",
+        "Colonial Revival"
+      ],
+      "commercial_anchor": null,
+      "wooded": true,
+      "specialty_style": "Tudor Revival",
+      "roofing_concerns": [
+        "Slate, cedar shake, and copper roofing are common in Gates Mills' historic estates — replacement requires specialty contractors familiar with high-end materials and Hunt Club aesthetic standards.",
+        "Riverside properties along the Chagrin face heavier tree debris loads and occasional storm damage from mature canopy fall."
+      ]
+    },
+    {
+      "slug": "highland-heights",
+      "name": "Highland Heights",
+      "full_name": "Highland Heights, Ohio",
+      "home_era": "1960s through the 2000s",
+      "streets": [
+        "Wilson Mills Road",
+        "Highland Road",
+        "Bishop Road"
+      ],
+      "architectural_styles": [
+        "1960s-70s colonials",
+        "ranches",
+        "newer 1990s-2000s colonials"
+      ],
+      "commercial_anchor": null,
+      "wooded": false,
+      "specialty_style": "1960s-70s colonials",
+      "roofing_concerns": [
+        "Highland Heights' housing skews newer than the inner-ring suburbs to the west — most homes along Wilson Mills, Highland, and Bishop are 1960s-2000s, so tear-offs typically only have one or two layers and decking is generally in good shape.",
+        "The 1990s-2000s colonials with steep-pitched roofs and front-facing gables need careful kickout flashing at the wall-roof intersections, which is the most common point of failure we see."
+      ]
+    },
+    {
+      "slug": "hunting-valley",
+      "name": "Hunting Valley",
+      "full_name": "Hunting Valley, Ohio",
+      "home_era": "early 20th century mansions through contemporary custom estates",
+      "streets": [
+        "River Road",
+        "Shaker Boulevard",
+        "Chagrin River Road"
+      ],
+      "architectural_styles": [
+        "Colonial Revivals",
+        "Tudor mansions",
+        "English country estates"
+      ],
+      "commercial_anchor": null,
+      "wooded": true,
+      "specialty_style": "Colonial Revivals",
+      "roofing_concerns": [
+        "Estate-scale roofs with slate, cedar shake, and complex copper flashing work require specialty installer expertise — these are not standard architectural shingle jobs.",
+        "Heavily wooded properties along the Chagrin River corridor see significant tree debris and occasional fallen-limb damage; regular inspections and tree-line trimming are essential."
+      ]
+    },
+    {
+      "slug": "lakewood",
+      "name": "Lakewood",
+      "full_name": "Lakewood, Ohio",
+      "home_era": "1900s through the 1930s",
+      "streets": [
+        "Detroit Avenue",
+        "Madison Avenue",
+        "Clifton Boulevard"
+      ],
+      "architectural_styles": [
+        "Cleveland double",
+        "Colonial Revival",
+        "Bungalow"
+      ],
+      "commercial_anchor": "Beck Center for the Arts",
+      "wooded": false,
+      "specialty_style": "Colonial Revival",
+      "roofing_concerns": [
+        "TODO"
+      ]
+    },
+    {
+      "slug": "lyndhurst",
+      "name": "Lyndhurst",
+      "full_name": "Lyndhurst, Ohio",
+      "home_era": "1950s through the 1980s, with newer pockets",
+      "streets": [
+        "Mayfield Road",
+        "Brainard Road",
+        "Cedar Road"
+      ],
+      "architectural_styles": [
+        "mid-century ranches",
+        "split-levels",
+        "1960s colonials"
+      ],
+      "commercial_anchor": null,
+      "wooded": false,
+      "specialty_style": "1960s colonials",
+      "roofing_concerns": [
+        "Lyndhurst's mid-century ranches along Mayfield Road and Brainard Road have the long, low-pitch rooflines typical of the era — those are exactly the configurations where 3-tab shingles aged out fastest, and most of our Lyndhurst work is replacement on homes still wearing their original or first-replacement asphalt.",
+        "The 1960s colonials closer to Legacy Village have more complex roof geometries with multiple dormers, where we focus on flashing detail at every sidewall."
+      ]
+    },
+    {
+      "slug": "maple-heights",
+      "name": "Maple Heights",
+      "full_name": "Maple Heights, Ohio",
+      "home_era": "1940s through the 1960s",
+      "streets": [
+        "Broadway Avenue",
+        "Libby Road",
+        "Granger Road"
+      ],
+      "architectural_styles": [
+        "postwar Cape Cods",
+        "small ranches",
+        "bungalows"
+      ],
+      "commercial_anchor": null,
+      "wooded": false,
+      "specialty_style": "some 1960s colonials",
+      "roofing_concerns": [
+        "Maple Heights is primarily 1940s-60s postwar housing, dense, and most homes are now in their third roof cycle since original construction — the original framing on Cape Cods along Libby and Granger is generally sound but original 2x4 rafters at 24-inch centers are sometimes undersized for modern shingle weight, which we evaluate during tear-off.",
+        "Postwar Cape dormers are the recurring leak point — old flashing was often just tarpaper folded, and we strip and rebuild the flashing assembly every time."
+      ]
+    },
+    {
+      "slug": "mayfield",
+      "name": "Mayfield",
+      "full_name": "Mayfield Village, Ohio",
+      "home_era": "1940s through the 2000s",
+      "streets": [
+        "SOM Center Road",
+        "Wilson Mills Road",
+        "Worton Boulevard"
+      ],
+      "architectural_styles": [
+        "mid-century colonials",
+        "split-levels",
+        "ranches"
+      ],
+      "commercial_anchor": null,
+      "wooded": true,
+      "specialty_style": "mid-century colonials",
+      "roofing_concerns": [
+        "Mayfield's housing dates largely to the mid-1900s with newer custom builds added since — most properties are now into their second or third roof cycle.",
+        "The southeast estates on multi-acre wooded lots have complex rooflines where flashing detail and decking inspection during tear-off matter most."
+      ]
+    },
+    {
+      "slug": "mayfield-heights",
+      "name": "Mayfield Heights",
+      "full_name": "Mayfield Heights, Ohio",
+      "home_era": "1950s through the 1980s",
+      "streets": [
+        "Mayfield Road",
+        "SOM Center Road",
+        "Lander Road"
+      ],
+      "architectural_styles": [
+        "mid-century ranches",
+        "split-levels",
+        "1970s colonials"
+      ],
+      "commercial_anchor": null,
+      "wooded": false,
+      "specialty_style": "1970s colonials",
+      "roofing_concerns": [
+        "Mayfield Heights properties along Mayfield Road and SOM Center have the I-271 wind-corridor exposure — wind-driven rain finds gaps that wouldn't matter on a more sheltered site, so we spec ridge-and-eave underlayment more heavily here than in nearby suburbs.",
+        "The mid-century split-levels off Lander and Wilson Mills have the multi-elevation rooflines that need ice-and-water shield at every transition."
+      ]
+    },
+    {
+      "slug": "moreland-hills",
+      "name": "Moreland Hills",
+      "full_name": "Moreland Hills, Ohio",
+      "home_era": "1960s through the 1990s, with continuing custom builds",
+      "streets": [
+        "Chagrin Boulevard",
+        "SOM Center Road",
+        "Jackson Road"
+      ],
+      "architectural_styles": [
+        "Colonial Revival",
+        "ranch",
+        "contemporary"
+      ],
+      "commercial_anchor": null,
+      "wooded": true,
+      "specialty_style": "Colonial Revival",
+      "roofing_concerns": [
+        "Heavily wooded lots throughout Moreland Hills create persistent valley and gutter debris — gutter guards strongly recommended.",
+        "Sloped lots with walkout basements often have multi-elevation rooflines requiring experienced ice-dam prevention work."
+      ]
+    },
+    {
+      "slug": "north-randall",
+      "name": "North Randall",
+      "full_name": "North Randall, Ohio",
+      "home_era": "1950s through the 1970s",
+      "streets": [
+        "Northfield Road",
+        "Emery Road",
+        "Miles Road"
+      ],
+      "architectural_styles": [
+        "postwar ranches",
+        "small Capes"
+      ],
+      "commercial_anchor": "JACK Thistledown Racino",
+      "wooded": false,
+      "specialty_style": null,
+      "roofing_concerns": [
+        "North Randall's residential footprint is small and mostly postwar ranches — straightforward one-or-two-layer tear-offs are the norm.",
+        "The commercial corridor along Northfield Road carries our TPO and EPDM work on the Racino, Amazon facility, and surrounding retail."
+      ]
+    },
+    {
+      "slug": "north-royalton",
+      "name": "North Royalton",
+      "full_name": "North Royalton, Ohio",
+      "home_era": "1970s through the 1990s, with 1940s-60s pockets",
+      "streets": [
+        "Royalton Road (SR 82)",
+        "State Road (SR 94)",
+        "York Road"
+      ],
+      "architectural_styles": [
+        "1970s-80s colonials",
+        "split-levels",
+        "ranches"
+      ],
+      "commercial_anchor": null,
+      "wooded": true,
+      "specialty_style": "1970s-80s colonials",
+      "roofing_concerns": [
+        "North Royalton's median construction year is 1983 — most homes here are into their first or second replacement cycle, where original builder-grade flashing is a recurring failure point.",
+        "The wooded southern portion of the city has properties on larger lots where heavy tree canopy creates real gutter loading and ice dam concerns on shaded eaves."
+      ]
+    },
+    {
+      "slug": "oakwood",
+      "name": "Oakwood",
+      "full_name": "Oakwood Village, Ohio",
+      "home_era": "1950s through the 1980s",
+      "streets": [
+        "Broadway Avenue",
+        "Forbes Road",
+        "Macedonia Road"
+      ],
+      "architectural_styles": [
+        "mid-century ranches",
+        "Capes",
+        "split-levels"
+      ],
+      "commercial_anchor": null,
+      "wooded": false,
+      "specialty_style": null,
+      "roofing_concerns": [
+        "Oakwood's residential housing is mostly mid-century ranches and Capes — straightforward tear-offs with the typical postwar dormer flashing patterns.",
+        "The light-industrial properties along Broadway carry our commercial TPO and EPDM work on small manufacturing and warehouse buildings."
+      ]
+    },
+    {
+      "slug": "orange",
+      "name": "Orange",
+      "full_name": "Orange, Ohio (Orange Village)",
+      "home_era": "1960s through the 1990s",
+      "streets": [
+        "Lander Road",
+        "Brainard Road",
+        "Chagrin Boulevard"
+      ],
+      "architectural_styles": [
+        "Colonial",
+        "Tudor",
+        "ranch"
+      ],
+      "commercial_anchor": null,
+      "wooded": true,
+      "specialty_style": "Colonial",
+      "roofing_concerns": [
+        "Heavily wooded lots — debris-driven gutter and valley issues are routine.",
+        "Many homes are now in their second roof-replacement cycle since original construction."
+      ]
+    },
+    {
+      "slug": "parma",
+      "name": "Parma",
+      "full_name": "Parma, Ohio",
+      "home_era": "1940s through the 1970s",
+      "streets": [
+        "Ridge Road",
+        "State Road",
+        "Pearl Road"
+      ],
+      "architectural_styles": [
+        "Cape Cod bungalows",
+        "brick ranches",
+        "1.5-story homes with dormers"
+      ],
+      "commercial_anchor": null,
+      "wooded": false,
+      "specialty_style": "Colonials",
+      "roofing_concerns": [
+        "Most Parma roofs are now in their second or third replacement cycle since the original 1950s-60s build, and the 1.5-story bungalows with front dormers have specific flashing challenges where the dormer sidewalls meet the main roof plane.",
+        "Split-level homes from the 70s, common throughout Parma Southeast, have multi-elevation rooflines that need careful ice-and-water shield work at every transition."
+      ]
+    },
+    {
+      "slug": "parma-heights",
+      "name": "Parma Heights",
+      "full_name": "Parma Heights, Ohio",
+      "home_era": "mid-1940s through the late 1960s",
+      "streets": [
+        "Pearl Road",
+        "York Road",
+        "Stumph Road"
+      ],
+      "architectural_styles": [
+        "postwar Capes",
+        "ranches",
+        "1950s-60s colonials"
+      ],
+      "commercial_anchor": null,
+      "wooded": false,
+      "specialty_style": "1950s-60s colonials",
+      "roofing_concerns": [
+        "Parma Heights' housing is overwhelmingly postwar — over 85% of homes in the southwest neighborhood were built between 1945 and 1964 — so tear-offs frequently involve multiple layers.",
+        "The Cape Cod and ranch dormer flashing patterns that define this housing era are where we focus the most detail."
+      ]
+    },
+    {
+      "slug": "pepper-pike",
+      "name": "Pepper Pike",
+      "full_name": "Pepper Pike, Ohio",
+      "home_era": "1960s through the 1970s, with continuing custom-build infill",
+      "streets": [
+        "Shaker Boulevard",
+        "Lander Road",
+        "Brainard Road"
+      ],
+      "architectural_styles": [
+        "luxury Colonials",
+        "French Provincial",
+        "Tudor Revivals"
+      ],
+      "commercial_anchor": "Landerwood Plaza",
+      "wooded": true,
+      "specialty_style": "luxury Colonials",
+      "roofing_concerns": [
+        "Large-lot estates with complex multi-pitch rooflines, dormers, and skylights require thorough flashing and ventilation work — quick patch jobs rarely hold up.",
+        "Heavily wooded lots throughout Pepper Pike create persistent debris accumulation in valleys and gutters; gutter guards are commonly needed."
+      ]
+    },
+    {
+      "slug": "richmond-heights",
+      "name": "Richmond Heights",
+      "full_name": "Richmond Heights, Ohio",
+      "home_era": "1950s through the 1970s",
+      "streets": [
+        "Richmond Road",
+        "Highland Road",
+        "Chardon Road"
+      ],
+      "architectural_styles": [
+        "mid-century ranches",
+        "split-levels",
+        "colonials"
+      ],
+      "commercial_anchor": null,
+      "wooded": false,
+      "specialty_style": "colonials",
+      "roofing_concerns": [
+        "Richmond Heights' mid-century ranches and split-levels are mostly into their multi-cycle re-roofing era — original flashing and venting are typical replacement points.",
+        "The 1960s-70s split-levels along Highland and Richmond Roads have multi-elevation rooflines that need ice-and-water shield at every transition."
+      ]
+    },
+    {
+      "slug": "shaker-heights",
+      "name": "Shaker Heights",
+      "full_name": "Shaker Heights, Ohio",
+      "home_era": "1910s through the 1930s, with selective newer infill",
+      "streets": [
+        "Shaker Boulevard",
+        "Van Aken Boulevard",
+        "Fairmount Boulevard"
+      ],
+      "architectural_styles": [
+        "English Tudor",
+        "Colonial Revival",
+        "Georgian Revival"
+      ],
+      "commercial_anchor": "Van Aken District",
+      "wooded": true,
+      "specialty_style": "English Tudor",
+      "roofing_concerns": [
+        "Shaker's strict architectural review (the 'Shaker Standard') requires careful materials selection — designer shingles in slate-look profiles or actual slate replacement are common requests, not standard architectural shingles.",
+        "Original slate, tile, and wood-shake roofs are still common and require specialty roofing knowledge — most general contractors aren't equipped for proper slate or tile work."
+      ]
+    },
+    {
+      "slug": "solon",
+      "name": "Solon",
+      "full_name": "Solon, Ohio",
+      "home_era": "1960s through the 2010s",
+      "streets": [
+        "SOM Center Road",
+        "Bainbridge Road",
+        "Aurora Road"
+      ],
+      "architectural_styles": [
+        "1970s-80s colonials",
+        "1990s-2000s custom builds",
+        "newer luxury contemporaries"
+      ],
+      "commercial_anchor": "Nestlé R&D Center",
+      "wooded": true,
+      "specialty_style": "1970s-80s colonials",
+      "roofing_concerns": [
+        "Solon's housing is mostly newer than the inner-ring eastern suburbs — 1970s through current, with substantial 1990s-2010s custom-build inventory in the south and west subdivisions.",
+        "The custom builds along Solon Boulevard and the developments off Cannon Road often have steep complex roof geometries with multiple dormers, valleys, and skylights, where we focus heavy detail on every flashing transition."
+      ]
+    },
+    {
+      "slug": "south-euclid",
+      "name": "South Euclid",
+      "full_name": "South Euclid, Ohio",
+      "home_era": "1920s through the 1950s",
+      "streets": [
+        "Cedar Road",
+        "Mayfield Road",
+        "Warrensville Center Road"
+      ],
+      "architectural_styles": [
+        "1920s colonial revivals",
+        "1940s-50s capes and bungalows",
+        "some 1960s ranches near Mayfield"
+      ],
+      "commercial_anchor": "Cedar Center South",
+      "wooded": false,
+      "specialty_style": "1920s colonial revivals",
+      "roofing_concerns": [
+        "South Euclid's 1920s-1950s housing stock means we routinely deal with three or four shingle layers during tear-offs, and the older homes along Cedar and Warrensville Center frequently have original cedar shake underneath that has to come off down to the deck.",
+        "Cape Cods with front dormers are the city's signature housing type, and the dormer sidewall flashing is consistently where we find old roof leaks."
+      ]
+    },
+    {
+      "slug": "south-russell",
+      "name": "South Russell",
+      "full_name": "South Russell, Ohio",
+      "home_era": "1960s through the 2000s",
+      "streets": [
+        "Chagrin Boulevard",
+        "Bell Road",
+        "Chillicothe Road"
+      ],
+      "architectural_styles": [
+        "ranches",
+        "custom contemporaries",
+        "split-levels"
+      ],
+      "commercial_anchor": null,
+      "wooded": true,
+      "specialty_style": "custom contemporaries",
+      "roofing_concerns": [
+        "South Russell sits in Geauga County's snow belt and gets noticeably more snow load than Cuyahoga County properties, so ice-and-water shield extending up at least three feet from eaves is a non-negotiable on every replacement.",
+        "Properties along Bell Road and Chillicothe Road have substantial tree cover, which keeps debris in valleys and makes annual gutter cleanings genuinely necessary, not optional."
+      ]
+    },
+    {
+      "slug": "university-heights",
+      "name": "University Heights",
+      "full_name": "University Heights, Ohio",
+      "home_era": "1920s through the 1950s",
+      "streets": [
+        "Cedar Road",
+        "Warrensville Center Road",
+        "Fairmount Boulevard"
+      ],
+      "architectural_styles": [
+        "1920s tudor and colonial revivals",
+        "1940s-50s capes and bungalows",
+        "some larger center-hall colonials near Fairmount"
+      ],
+      "commercial_anchor": "Cedar Center",
+      "wooded": false,
+      "specialty_style": "1920s tudor and colonial revivals",
+      "roofing_concerns": [
+        "University Heights' housing stock is concentrated in 1920s-1950s, so most homes are now on their third or fourth roof — the original tongue-and-groove decking we find on tear-offs along Cedar Road and Warrensville Center is often warped at the eaves and needs partial sheathing replacement.",
+        "Steeper-pitched 1920s tudors near John Carroll have complex valley intersections that need careful step-flashing detail at every dormer transition."
+      ]
+    },
+    {
+      "slug": "warrensville-heights",
+      "name": "Warrensville Heights",
+      "full_name": "Warrensville Heights, Ohio",
+      "home_era": "1940s through the 1970s",
+      "streets": [
+        "Northfield Road",
+        "Emery Road",
+        "Richmond Road"
+      ],
+      "architectural_styles": [
+        "postwar Capes",
+        "ranches",
+        "split-levels"
+      ],
+      "commercial_anchor": null,
+      "wooded": false,
+      "specialty_style": null,
+      "roofing_concerns": [
+        "Warrensville Heights' postwar housing is now well into its multi-cycle re-roofing era — typical Cape and ranch tear-off patterns.",
+        "The Northfield Road commercial corridor carries our TPO and EPDM flat-roof work on retail and office properties."
+      ]
+    },
+    {
+      "slug": "wickliffe",
+      "name": "Wickliffe",
+      "full_name": "Wickliffe, Ohio",
+      "home_era": "1916 through the 1960s",
+      "streets": [
+        "Euclid Avenue",
+        "Ridge Road",
+        "Lloyd Road"
+      ],
+      "architectural_styles": [
+        "early 20th-century cottages",
+        "1930s Capes",
+        "postwar ranches"
+      ],
+      "commercial_anchor": null,
+      "wooded": true,
+      "specialty_style": null,
+      "roofing_concerns": [
+        "Wickliffe was incorporated in 1916, so the core residential stock predates most surrounding suburbs — multi-layer tear-offs with original cedar shake possible underneath are common patterns.",
+        "The historic Coulby Mansion area and the older streets near downtown have properties that need careful flashing and material-matching work."
+      ]
+    },
+    {
+      "slug": "willoughby",
+      "name": "Willoughby",
+      "full_name": "Willoughby, Ohio",
+      "home_era": "the 1850s through the 1970s",
+      "streets": [
+        "Erie Street",
+        "Euclid Avenue",
+        "Vine Street"
+      ],
+      "architectural_styles": [
+        "Greek Revival",
+        "Gothic",
+        "Italianate"
+      ],
+      "commercial_anchor": "Downtown Willoughby Historic District",
+      "wooded": false,
+      "specialty_style": null,
+      "roofing_concerns": [
+        "Willoughby's historic core has 69 buildings on the National Register — the Greek, Gothic, Italianate, and Classical Revival architecture there requires careful flashing and material-matching work where we don't default to standard architectural shingles.",
+        "Surrounding residential areas range from older homes near downtown to mid-century housing on the city's edges — tear-off complexity varies accordingly."
+      ]
+    },
+    {
+      "slug": "willoughby-hills",
+      "name": "Willoughby Hills",
+      "full_name": "Willoughby Hills, Ohio",
+      "home_era": "1950s through the 2000s",
+      "streets": [
+        "Chardon Road",
+        "Bishop Road",
+        "River Road"
+      ],
+      "architectural_styles": [
+        "mid-century ranches",
+        "1970s-90s colonials",
+        "newer custom homes"
+      ],
+      "commercial_anchor": null,
+      "wooded": true,
+      "specialty_style": "1970s-90s colonials",
+      "roofing_concerns": [
+        "Willoughby Hills' wooded character and larger lots create ongoing gutter loading and ice dam concerns on shaded eaves — gutter guards and heavier ice-and-water shield are routine specs here.",
+        "The mix of mid-century to newer custom homes means tear-off patterns vary widely from property to property."
+      ]
+    },
+    {
+      "slug": "woodmere",
+      "name": "Woodmere",
+      "full_name": "Woodmere, Ohio",
+      "home_era": "primarily small commercial with a small residential pocket",
+      "streets": [
+        "Chagrin Boulevard",
+        "Brainard Road"
+      ],
+      "architectural_styles": [
+        "mid-century commercial",
+        "small residential bungalows"
+      ],
+      "commercial_anchor": null,
+      "wooded": false,
+      "specialty_style": null,
+      "roofing_concerns": [
+        "Woodmere is mostly the Eton Chagrin Boulevard commercial corridor — flat-roof systems on retail buildings, restaurant TPO, and small office EPDM — so most of our work here is commercial maintenance and repair rather than residential.",
+        "The handful of residential properties along Brainard Road tend to be older bungalows with original framing that needs sheathing inspection during tear-offs."
+      ]
+    }
+  ]
+}
