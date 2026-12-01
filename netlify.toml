@@ -1,5 +1,7 @@
 [build]
-  publish = "."
+  command = "python3 build/generate.py"
+  publish = "_site"
+  environment = { PYTHON_VERSION = "3.13" }
 
 [[headers]]
   for = "/*"
