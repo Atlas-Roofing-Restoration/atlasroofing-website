@@ -21,3 +21,6 @@ Never edit generated topic pages directly; they are rebuilt on every deploy.
 
 Built Nov 2026 by reverse-engineering the live pages. Verified: output matched
 all 1,887 live topic pages and every other site file byte-for-byte.
+
+Workflow: each change goes on a branch, Netlify builds a deploy preview from the
+pull request, and the branch is merged to `main` only after the preview is checked.
