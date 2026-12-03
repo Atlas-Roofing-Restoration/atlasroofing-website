@@ -22,7 +22,8 @@
       "roofing_concerns": [
         "Mature tree canopy along Cedar, Fairmount, and South Park drops debris into valleys and gutters year-round, requiring proper gutter sizing and often gutter guards on tree-heavy lots.",
         "Tudor and Colonial homes have steeper pitches and more complex multi-pitch rooflines with intersecting valleys, dormers, and chimney transitions that require experienced flashing work."
-      ]
+      ],
+      "price_range": "$10,000-$25,000"
     },
     {
       "slug": "bedford",
@@ -45,7 +46,8 @@
       "roofing_concerns": [
         "Bedford's historic district along Broadway has true century homes — original wood-shake roofs that were re-roofed multiple times mean tear-offs frequently expose damaged sheathing and original framing that needs evaluation.",
         "The newer 1950s-70s housing on the edges has standard mid-century concerns but is generally simpler work."
-      ]
+      ],
+      "price_range": "$6,000-$12,000"
     },
     {
       "slug": "bedford-heights",
@@ -68,7 +70,8 @@
       "roofing_concerns": [
         "Bedford Heights has a meaningful share of light industrial property along Northfield and Rockside — flat TPO and EPDM systems on warehouse and small-manufacturing buildings make up a significant portion of our work here, alongside the residential ranches and split-levels.",
         "The mid-century split-levels off Solon Road have the multi-elevation rooflines that need ice-and-water shield at every transition, the same pattern we see throughout the southeast Cuyahoga suburbs."
-      ]
+      ],
+      "price_range": "$6,000-$12,000"
     },
     {
       "slug": "bentleyville",
@@ -91,7 +94,8 @@
       "roofing_concerns": [
         "Bentleyville's tree canopy is thick — properties along Chagrin River Road and Solon Road have heavy oak and maple cover, which means leaf load on gutters is a year-round issue and ice dams form fast where shaded eaves stay frozen.",
         "Wooded lot setbacks make crane access for tear-offs more involved than typical suburban jobs, and we plan staging accordingly."
-      ]
+      ],
+      "price_range": "$10,000-$25,000"
     },
     {
       "slug": "chagrin-falls",
@@ -114,7 +118,8 @@
       "roofing_concerns": [
         "Many of Chagrin Falls' historic homes have original slate or wood-shake roofs — when these need replacement, matching the historic look while installing a modern long-life system is essential to maintaining property value.",
         "Steep pitches and complex Victorian rooflines with multiple gables, turrets, and intersecting planes are common — flashing detail makes or breaks these jobs."
-      ]
+      ],
+      "price_range": "$10,000-$25,000"
     },
     {
       "slug": "chesterland",
@@ -137,7 +142,8 @@
       "roofing_concerns": [
         "Chesterland sits in Geauga County's snow belt and properties along Mayfield, Wilson Mills, and Caves Road see noticeably more snow load and longer freeze-thaw cycles than Cuyahoga County jobs — ice-and-water shield extending well up from the eaves is mandatory.",
         "The semi-rural lots have heavy tree cover, which means valley debris and gutter cleanings are bigger ongoing concerns than in dense suburbs."
-      ]
+      ],
+      "price_range": "$8,000-$18,000"
     },
     {
       "slug": "cleveland",
@@ -160,7 +166,8 @@
       "roofing_concerns": [
         "Cleveland's century-old housing stock has been re-roofed multiple times — careful tear-off down to deck (sometimes through 2-3 layers) is needed to deliver a proper long-term roof.",
         "Cleveland double-deck homes (the iconic two-family configuration) have unique roof geometries with complex flashings around dormers and stairwell additions that require experienced installers."
-      ]
+      ],
+      "price_range": "$6,000-$12,000"
     },
     {
       "slug": "cleveland-heights",
@@ -183,7 +190,8 @@
       "roofing_concerns": [
         "Most original 1920s-era roofs were replaced once in the 1990s-2000s and are now reaching their second 25-30 year cycle — Cleveland Heights is one of the higher-volume residential roofing markets in Cuyahoga County.",
         "Many brick facades with complex chimneys require careful flashing attention; chimney leaks are a common service call in older Cleveland Heights homes."
-      ]
+      ],
+      "price_range": "$8,000-$18,000"
     },
     {
       "slug": "eastlake",
@@ -206,7 +214,8 @@
       "roofing_concerns": [
         "Eastlake's housing is mostly smaller postwar styles — incorporated in 1948, the residential building boom hit through the 1960s.",
         "Proximity to Lake Erie creates heavier wind exposure than inland properties, so we spec heavier underlayment and tighter ridge nailing on lakefront and near-lake jobs."
-      ]
+      ],
+      "price_range": "$6,000-$12,000"
     },
     {
       "slug": "garfield-heights",
@@ -229,7 +238,8 @@
       "roofing_concerns": [
         "Garfield Heights' housing along Granger and Turney spans 1920s-1960s, so tear-offs vary substantially — the older homes near Turney often have multiple shingle layers over original cedar shake, while the postwar Capes off Granger and Broadway are typically simpler one-or-two-layer tear-offs.",
         "The 1920s-30s tudors near Turney have steep complex roof geometries with deep eaves and multiple dormers where flashing detail matters most."
-      ]
+      ],
+      "price_range": "$6,000-$12,000"
     },
     {
       "slug": "gates-mills",
@@ -252,7 +262,8 @@
       "roofing_concerns": [
         "Slate, cedar shake, and copper roofing are common in Gates Mills' historic estates — replacement requires specialty contractors familiar with high-end materials and Hunt Club aesthetic standards.",
         "Riverside properties along the Chagrin face heavier tree debris loads and occasional storm damage from mature canopy fall."
-      ]
+      ],
+      "price_range": "$10,000-$25,000"
     },
     {
       "slug": "highland-heights",
@@ -275,7 +286,8 @@
       "roofing_concerns": [
         "Highland Heights' housing skews newer than the inner-ring suburbs to the west — most homes along Wilson Mills, Highland, and Bishop are 1960s-2000s, so tear-offs typically only have one or two layers and decking is generally in good shape.",
         "The 1990s-2000s colonials with steep-pitched roofs and front-facing gables need careful kickout flashing at the wall-roof intersections, which is the most common point of failure we see."
-      ]
+      ],
+      "price_range": "$8,000-$18,000"
     },
     {
       "slug": "hunting-valley",
@@ -298,7 +310,8 @@
       "roofing_concerns": [
         "Estate-scale roofs with slate, cedar shake, and complex copper flashing work require specialty installer expertise — these are not standard architectural shingle jobs.",
         "Heavily wooded properties along the Chagrin River corridor see significant tree debris and occasional fallen-limb damage; regular inspections and tree-line trimming are essential."
-      ]
+      ],
+      "price_range": "$10,000-$25,000"
     },
     {
       "slug": "lakewood",
@@ -321,7 +334,8 @@
       "roofing_concerns": [
         "Lakewood's housing is some of the oldest we work in. Cleveland doubles, bungalows, and Colonial Revivals built from the 1900s through the 1930s have often been re-roofed more than once, so tear-offs commonly uncover multiple layers, aging decking, and framing that needs to be evaluated before new material goes down.",
         "Homes sit close together, and Cleveland doubles put two units under one roof. Staging, debris control, and protecting neighboring properties take planning on every job, and flashing at porch roofs, dormers, and chimneys gets extra attention."
-      ]
+      ],
+      "price_range": "$8,000-$18,000"
     },
     {
       "slug": "lyndhurst",
@@ -344,7 +358,8 @@
       "roofing_concerns": [
         "Lyndhurst's mid-century ranches along Mayfield Road and Brainard Road have the long, low-pitch rooflines typical of the era — those are exactly the configurations where 3-tab shingles aged out fastest, and most of our Lyndhurst work is replacement on homes still wearing their original or first-replacement asphalt.",
         "The 1960s colonials closer to Legacy Village have more complex roof geometries with multiple dormers, where we focus on flashing detail at every sidewall."
-      ]
+      ],
+      "price_range": "$8,000-$18,000"
     },
     {
       "slug": "maple-heights",
@@ -367,7 +382,8 @@
       "roofing_concerns": [
         "Maple Heights is primarily 1940s-60s postwar housing, dense, and most homes are now in their third roof cycle since original construction — the original framing on Cape Cods along Libby and Granger is generally sound but original 2x4 rafters at 24-inch centers are sometimes undersized for modern shingle weight, which we evaluate during tear-off.",
         "Postwar Cape dormers are the recurring leak point — old flashing was often just tarpaper folded, and we strip and rebuild the flashing assembly every time."
-      ]
+      ],
+      "price_range": "$6,000-$12,000"
     },
     {
       "slug": "mayfield",
@@ -390,7 +406,8 @@
       "roofing_concerns": [
         "Mayfield's housing dates largely to the mid-1900s with newer custom builds added since — most properties are now into their second or third roof cycle.",
         "The southeast estates on multi-acre wooded lots have complex rooflines where flashing detail and decking inspection during tear-off matter most."
-      ]
+      ],
+      "price_range": "$8,000-$18,000"
     },
     {
       "slug": "mayfield-heights",
@@ -413,7 +430,8 @@
       "roofing_concerns": [
         "Mayfield Heights properties along Mayfield Road and SOM Center have the I-271 wind-corridor exposure — wind-driven rain finds gaps that wouldn't matter on a more sheltered site, so we spec ridge-and-eave underlayment more heavily here than in nearby suburbs.",
         "The mid-century split-levels off Lander and Wilson Mills have the multi-elevation rooflines that need ice-and-water shield at every transition."
-      ]
+      ],
+      "price_range": "$8,000-$18,000"
     },
     {
       "slug": "moreland-hills",
@@ -436,7 +454,8 @@
       "roofing_concerns": [
         "Heavily wooded lots throughout Moreland Hills create persistent valley and gutter debris — gutter guards strongly recommended.",
         "Sloped lots with walkout basements often have multi-elevation rooflines requiring experienced ice-dam prevention work."
-      ]
+      ],
+      "price_range": "$10,000-$25,000"
     },
     {
       "slug": "north-randall",
@@ -458,7 +477,8 @@
       "roofing_concerns": [
         "North Randall's residential footprint is small and mostly postwar ranches — straightforward one-or-two-layer tear-offs are the norm.",
         "The commercial corridor along Northfield Road carries our TPO and EPDM work on the Racino, Amazon facility, and surrounding retail."
-      ]
+      ],
+      "price_range": "$6,000-$12,000"
     },
     {
       "slug": "north-royalton",
@@ -481,7 +501,8 @@
       "roofing_concerns": [
         "North Royalton's median construction year is 1983 — most homes here are into their first or second replacement cycle, where original builder-grade flashing is a recurring failure point.",
         "The wooded southern portion of the city has properties on larger lots where heavy tree canopy creates real gutter loading and ice dam concerns on shaded eaves."
-      ]
+      ],
+      "price_range": "$8,000-$18,000"
     },
     {
       "slug": "oakwood",
@@ -504,7 +525,8 @@
       "roofing_concerns": [
         "Oakwood's residential housing is mostly mid-century ranches and Capes — straightforward tear-offs with the typical postwar dormer flashing patterns.",
         "The light-industrial properties along Broadway carry our commercial TPO and EPDM work on small manufacturing and warehouse buildings."
-      ]
+      ],
+      "price_range": "$8,000-$18,000"
     },
     {
       "slug": "orange",
@@ -527,7 +549,8 @@
       "roofing_concerns": [
         "Heavily wooded lots — debris-driven gutter and valley issues are routine.",
         "Many homes are now in their second roof-replacement cycle since original construction."
-      ]
+      ],
+      "price_range": "$10,000-$25,000"
     },
     {
       "slug": "parma",
@@ -550,7 +573,8 @@
       "roofing_concerns": [
         "Most Parma roofs are now in their second or third replacement cycle since the original 1950s-60s build, and the 1.5-story bungalows with front dormers have specific flashing challenges where the dormer sidewalls meet the main roof plane.",
         "Split-level homes from the 70s, common throughout Parma Southeast, have multi-elevation rooflines that need careful ice-and-water shield work at every transition."
-      ]
+      ],
+      "price_range": "$8,000-$18,000"
     },
     {
       "slug": "parma-heights",
@@ -573,7 +597,8 @@
       "roofing_concerns": [
         "Parma Heights' housing is overwhelmingly postwar — over 85% of homes in the southwest neighborhood were built between 1945 and 1964 — so tear-offs frequently involve multiple layers.",
         "The Cape Cod and ranch dormer flashing patterns that define this housing era are where we focus the most detail."
-      ]
+      ],
+      "price_range": "$6,000-$12,000"
     },
     {
       "slug": "pepper-pike",
@@ -596,7 +621,8 @@
       "roofing_concerns": [
         "Large-lot estates with complex multi-pitch rooflines, dormers, and skylights require thorough flashing and ventilation work — quick patch jobs rarely hold up.",
         "Heavily wooded lots throughout Pepper Pike create persistent debris accumulation in valleys and gutters; gutter guards are commonly needed."
-      ]
+      ],
+      "price_range": "$10,000-$25,000"
     },
     {
       "slug": "richmond-heights",
@@ -619,7 +645,8 @@
       "roofing_concerns": [
         "Richmond Heights' mid-century ranches and split-levels are mostly into their multi-cycle re-roofing era — original flashing and venting are typical replacement points.",
         "The 1960s-70s split-levels along Highland and Richmond Roads have multi-elevation rooflines that need ice-and-water shield at every transition."
-      ]
+      ],
+      "price_range": "$8,000-$18,000"
     },
     {
       "slug": "shaker-heights",
@@ -642,7 +669,8 @@
       "roofing_concerns": [
         "Shaker's strict architectural review (the 'Shaker Standard') requires careful materials selection — designer shingles in slate-look profiles or actual slate replacement are common requests, not standard architectural shingles.",
         "Original slate, tile, and wood-shake roofs are still common and require specialty roofing knowledge — most general contractors aren't equipped for proper slate or tile work."
-      ]
+      ],
+      "price_range": "$10,000-$25,000"
     },
     {
       "slug": "solon",
@@ -665,7 +693,8 @@
       "roofing_concerns": [
         "Solon's housing is mostly newer than the inner-ring eastern suburbs — 1970s through current, with substantial 1990s-2010s custom-build inventory in the south and west subdivisions.",
         "The custom builds along Solon Boulevard and the developments off Cannon Road often have steep complex roof geometries with multiple dormers, valleys, and skylights, where we focus heavy detail on every flashing transition."
-      ]
+      ],
+      "price_range": "$8,000-$18,000"
     },
     {
       "slug": "south-euclid",
@@ -688,7 +717,8 @@
       "roofing_concerns": [
         "South Euclid's 1920s-1950s housing stock means we routinely deal with three or four shingle layers during tear-offs, and the older homes along Cedar and Warrensville Center frequently have original cedar shake underneath that has to come off down to the deck.",
         "Cape Cods with front dormers are the city's signature housing type, and the dormer sidewall flashing is consistently where we find old roof leaks."
-      ]
+      ],
+      "price_range": "$8,000-$18,000"
     },
     {
       "slug": "south-russell",
@@ -711,7 +741,8 @@
       "roofing_concerns": [
         "South Russell sits in Geauga County's snow belt and gets noticeably more snow load than Cuyahoga County properties, so ice-and-water shield extending up at least three feet from eaves is a non-negotiable on every replacement.",
         "Properties along Bell Road and Chillicothe Road have substantial tree cover, which keeps debris in valleys and makes annual gutter cleanings genuinely necessary, not optional."
-      ]
+      ],
+      "price_range": "$10,000-$25,000"
     },
     {
       "slug": "university-heights",
@@ -734,7 +765,8 @@
       "roofing_concerns": [
         "University Heights' housing stock is concentrated in 1920s-1950s, so most homes are now on their third or fourth roof — the original tongue-and-groove decking we find on tear-offs along Cedar Road and Warrensville Center is often warped at the eaves and needs partial sheathing replacement.",
         "Steeper-pitched 1920s tudors near John Carroll have complex valley intersections that need careful step-flashing detail at every dormer transition."
-      ]
+      ],
+      "price_range": "$8,000-$18,000"
     },
     {
       "slug": "warrensville-heights",
@@ -757,7 +789,8 @@
       "roofing_concerns": [
         "Warrensville Heights' postwar housing is now well into its multi-cycle re-roofing era — typical Cape and ranch tear-off patterns.",
         "The Northfield Road commercial corridor carries our TPO and EPDM flat-roof work on retail and office properties."
-      ]
+      ],
+      "price_range": "$6,000-$12,000"
     },
     {
       "slug": "wickliffe",
@@ -780,7 +813,8 @@
       "roofing_concerns": [
         "Wickliffe was incorporated in 1916, so the core residential stock predates most surrounding suburbs — multi-layer tear-offs with original cedar shake possible underneath are common patterns.",
         "The historic Coulby Mansion area and the older streets near downtown have properties that need careful flashing and material-matching work."
-      ]
+      ],
+      "price_range": "$6,000-$12,000"
     },
     {
       "slug": "willoughby",
@@ -803,7 +837,8 @@
       "roofing_concerns": [
         "Willoughby's historic core has 69 buildings on the National Register — the Greek, Gothic, Italianate, and Classical Revival architecture there requires careful flashing and material-matching work where we don't default to standard architectural shingles.",
         "Surrounding residential areas range from older homes near downtown to mid-century housing on the city's edges — tear-off complexity varies accordingly."
-      ]
+      ],
+      "price_range": "$8,000-$18,000"
     },
     {
       "slug": "willoughby-hills",
@@ -826,7 +861,8 @@
       "roofing_concerns": [
         "Willoughby Hills' wooded character and larger lots create ongoing gutter loading and ice dam concerns on shaded eaves — gutter guards and heavier ice-and-water shield are routine specs here.",
         "The mix of mid-century to newer custom homes means tear-off patterns vary widely from property to property."
-      ]
+      ],
+      "price_range": "$8,000-$18,000"
     },
     {
       "slug": "woodmere",
@@ -846,7 +882,8 @@
       "roofing_concerns": [
         "Woodmere is mostly the Eton Chagrin Boulevard commercial corridor — flat-roof systems on retail buildings, restaurant TPO, and small office EPDM — so most of our work here is commercial maintenance and repair rather than residential.",
         "The handful of residential properties along Brainard Road tend to be older bungalows with original framing that needs sheathing inspection during tear-offs."
-      ]
+      ],
+      "price_range": "$8,000-$18,000"
     }
   ]
 }

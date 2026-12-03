@@ -41,10 +41,11 @@ def load(name):
 
 
 def fill(text, city):
-    """Swap {name}, {full_name}, {slug} placeholders for a city's values."""
+    """Swap {name}, {full_name}, {slug}, {price_range} placeholders for a city's values."""
     return (text.replace("{full_name}", city["full_name"])
                 .replace("{name}", city["name"])
-                .replace("{slug}", city["slug"]))
+                .replace("{slug}", city["slug"])
+                .replace("{price_range}", city["price_range"]))
 
 
 def schema_tag(obj):
