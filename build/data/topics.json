@@ -120,7 +120,7 @@
         },
         {
           "q": "Are GAF shingles worth the upgrade?",
-          "a": "GAF is the largest roofing manufacturer in North America, with strong color/style options and warranty backing. As a 2026 GAF Certified™ installer, we offer the GAF System Plus Limited Warranty when GAF materials are used throughout."
+          "a": "GAF is the largest roofing manufacturer in North America, with strong color/style options and warranty backing. As a GAF Certified Plus™ contractor, a level fewer than 5% of roofing contractors hold, we can offer GAF's enhanced System Plus and Silver Pledge warranties when qualifying GAF products are used."
         }
       ],
       "related": [
@@ -402,7 +402,7 @@
       "name": "Free Roof Estimate",
       "category": "insurance",
       "title": "Free Roof Estimate in {name}, OH | No Obligation | Atlas Roofing",
-      "meta_description": "Free written roof estimate in {name}, OH. No obligation. Atlas Roofing — GAF Certified, BBB A+. Call (216) 888-3208.",
+      "meta_description": "Free written roof estimate in {name}, OH. No obligation. Atlas Roofing — GAF Certified Plus, BBB A+. Call (216) 888-3208.",
       "hero_p": "Free, written roof estimates throughout {name} — no cost, no obligation, no pressure. Atlas Roofing inspects your roof, documents what we find, and provides a written estimate you can compare against other quotes.",
       "hero_button": "Get Free Quote",
       "list_section": null,
@@ -427,7 +427,7 @@
       "name": "Free Roof Inspection",
       "category": "core",
       "title": "Free Roof Inspection in {name}, OH | No Obligation | Atlas Roofing",
-      "meta_description": "Schedule a free, no-pressure roof inspection in {name}, Ohio. Photos, written assessment, no obligation. Atlas Roofing — GAF Certified, BBB A+. Call (216) 888-3208.",
+      "meta_description": "Schedule a free, no-pressure roof inspection in {name}, Ohio. Photos, written assessment, no obligation. Atlas Roofing — GAF Certified Plus, BBB A+. Call (216) 888-3208.",
       "hero_p": "Free roof inspections in {name} — no cost, no obligation, no pressure. Atlas Roofing inspects roofs across {name} every week. We climb up, document what we find with photos, and give you an honest answer.",
       "hero_button": "Get Free Quote",
       "list_section": {
@@ -467,8 +467,8 @@
       "name": "GAF Timberline HDZ Installation",
       "category": "material",
       "title": "GAF Timberline HDZ Installation in {name}, OH | Atlas Roofing",
-      "meta_description": "GAF Timberline HDZ shingles installed in {name}, OH. Atlas Roofing — 2026 GAF Certified™. Free estimate. Call (216) 888-3208.",
-      "hero_p": "GAF Timberline HDZ is the most-installed shingle in North America — and the standard architectural shingle Atlas Roofing installs on {name} homes. Strong color selection, proven 30-year wind warranty, and GAF System Plus warranty coverage when installed by a Certified contractor.",
+      "meta_description": "GAF Timberline HDZ shingles installed in {name}, OH. Atlas Roofing — 2026 GAF Certified Plus™. Free estimate. Call (216) 888-3208.",
+      "hero_p": "GAF Timberline HDZ is the most-installed shingle in North America — and the standard architectural shingle Atlas Roofing installs on {name} homes. Strong color selection, proven 30-year wind warranty, and GAF's enhanced System Plus or Silver Pledge warranty coverage when installed by a GAF Certified Plus™ contractor like Atlas.",
       "hero_button": "Get Free Quote",
       "list_section": null,
       "faqs": [
@@ -478,7 +478,7 @@
         },
         {
           "q": "What warranty comes with GAF Timberline HDZ?",
-          "a": "As a 2026 GAF Certified™ contractor installing the GAF complete system (shingles, underlayment, ridge vents, starter, hip-and-ridge), we offer the GAF System Plus Limited Warranty."
+          "a": "Every Timberline HDZ roof carries GAF's standard warranty, which covers manufacturing defects for 10 years. As a GAF Certified Plus™ contractor (a level fewer than 5% of roofing contractors hold), Atlas can upgrade a qualifying system, with the required GAF accessories, to the System Plus Limited Warranty, which extends non-prorated coverage to 50 years, or to the Silver Pledge Limited Warranty, which adds 10 years of GAF-backed coverage for misapplication on top of the 50. Atlas also backs the installation with our own labor warranty."
         },
         {
           "q": "What colors are available?",
@@ -1040,7 +1040,7 @@
       "name": "Roof Inspection",
       "category": "core",
       "title": "Free Roof Inspection in {name}, OH | Atlas Roofing",
-      "meta_description": "Free, no-pressure roof inspection in {name}, Ohio. Atlas Roofing — GAF Certified, BBB A+. Honest assessment, photos, and no obligation. Call (216) 888-3208.",
+      "meta_description": "Free, no-pressure roof inspection in {name}, Ohio. Atlas Roofing — GAF Certified Plus, BBB A+. Honest assessment, photos, and no obligation. Call (216) 888-3208.",
       "hero_p": "Atlas Roofing provides free, no-obligation roof inspections throughout {name}. Whether you're worried about storm damage, planning a sale, or just due for a routine check, we'll climb the roof, document what we find with photos, and give you a clear honest assessment of what (if anything) needs to be addressed.",
       "hero_button": "Free Inspection",
       "list_section": {
@@ -1120,9 +1120,9 @@
       "slug": "roof-replacement",
       "name": "Roof Replacement",
       "category": "core",
-      "title": "Roof Replacement in {name}, OH | GAF Certified | Atlas Roofing",
-      "meta_description": "Professional roof replacement in {name}, Ohio. Atlas Roofing — GAF Certified, BBB A+. Free inspection, financing available, most jobs done in one day. Call (216) 888-3208.",
-      "hero_p": "When your {name} home's roof has reached the end of its life, a complete replacement is the only path to a long-term reliable result. Atlas Roofing & Restoration provides full roof replacements throughout {name} with GAF Certified™ installation, comprehensive warranty coverage, and most projects completed in a single day.",
+      "title": "Roof Replacement in {name}, OH | GAF Certified Plus | Atlas Roofing",
+      "meta_description": "Professional roof replacement in {name}, Ohio. Atlas Roofing — GAF Certified Plus, BBB A+. Free inspection, financing available, most jobs done in one day. Call (216) 888-3208.",
+      "hero_p": "When your {name} home's roof has reached the end of its life, a complete replacement is the only path to a long-term reliable result. Atlas Roofing & Restoration provides full roof replacements throughout {name} with GAF Certified Plus™ installation (a certification fewer than 5% of roofing contractors hold), three GAF warranty options, and most projects completed in a single day.",
       "hero_button": "Get Free Quote",
       "list_section": {
         "label": "What's Included",
@@ -1154,7 +1154,7 @@
         },
         {
           "q": "What warranty do I get?",
-          "a": "As a 2026 GAF Certified™ contractor, we offer the GAF System Plus Limited Warranty covering both materials and installation workmanship."
+          "a": "Atlas is a GAF Certified Plus™ contractor, a level fewer than 5% of roofing contractors hold. That lets us offer three GAF warranties on qualifying roofs. The standard GAF warranty covers manufacturing defects for 10 years. The System Plus Limited Warranty extends that non-prorated coverage to 50 years and includes tear-off and disposal. The Silver Pledge Limited Warranty gives you the same 50 years plus 10 to 15 years of GAF-backed coverage for misapplication, depending on the shingle. Atlas also stands behind the installation with our own labor warranty. We'll recommend the right option for your roof."
         }
       ],
       "related": [
