@@ -1146,7 +1146,7 @@
         },
         {
           "q": "What does a new roof cost in {name}?",
-          "a": "Most {name} residential roof replacements fall in the {price_range} range for standard architectural asphalt systems. Complex rooflines, decking replacement, or premium materials push costs higher. The only accurate price is a written estimate after a physical inspection."
+          "a": "Most {name} residential roof replacements fall in the {price_range} range for standard architectural asphalt systems. Every house is different, and the final price depends on roof size, the roofing system you choose (premium shingles, metal, slate), complex rooflines, and any decking that needs replacing. The only accurate price is a written estimate after a physical inspection."
         },
         {
           "q": "Do you offer financing?",
