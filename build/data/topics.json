@@ -171,12 +171,36 @@
         {
           "q": "What does the inspection cover?",
           "a": "Membrane condition, seam integrity, all flashing details, drains, penetrations, parapets, and any visible deck or insulation damage."
+        },
+        {
+          "q": "Do you inspect occupied buildings without disrupting tenants?",
+          "a": "Yes. Roof inspections happen on the roof, so tenants are rarely affected. We coordinate roof access with your property manager and follow your safety and sign-in requirements."
+        },
+        {
+          "q": "Can you tell if wet insulation is hiding under the membrane?",
+          "a": "A visual inspection shows warning signs such as soft spots, blisters, and ponding water. Confirming trapped moisture usually takes a moisture survey or core samples, which we can recommend when the signs point that way."
         }
       ],
       "related": [
         "commercial-roof-replacement",
         "commercial-roof-repair",
         "flat-roof-replacement"
+      ],
+      "sections": [
+        {
+          "heading": "What a commercial roof inspection covers",
+          "paragraphs": [
+            "We walk the entire roof surface and document the condition of the membrane, seams, flashings at walls and curbs, rooftop units, drains and scuppers, and parapet caps. Every finding is photographed and tied to a location on the roof, so your maintenance team or property manager can find it again.",
+            "Where leaks are suspected but not visible, we also look at the inside: stained ceiling tiles, the underside of the deck where it's accessible, and areas of ponding water that point to blocked drains or low spots in the deck."
+          ]
+        },
+        {
+          "heading": "What you get afterward",
+          "paragraphs": [
+            "A written report with photos, a plain rating of each area, and a recommendation: monitor, repair, restore, or replace. We give an honest estimate of remaining service life and a budget range for each option, so you can plan capital spending instead of reacting to an emergency leak.",
+            "Inspections are also useful before buying a building, before a lease renewal, and after any major storm. Insurers and lenders often ask for documented roof condition, and a dated report helps."
+          ]
+        }
       ]
     },
     {
@@ -196,12 +220,36 @@
         {
           "q": "How fast can you respond?",
           "a": "For active commercial leaks affecting business operations, we prioritize same-day or next-day response in {name}."
+        },
+        {
+          "q": "Do you offer temporary repairs?",
+          "a": "Yes. If water is coming in, we can stop the immediate leak with a temporary repair and recommend a permanent fix once the roof is dry enough to assess properly."
+        },
+        {
+          "q": "Will a repair affect my existing roof warranty?",
+          "a": "It can. Many manufacturer warranties require repairs to be done to their specifications. Send us any warranty paperwork you have and we'll work within it."
         }
       ],
       "related": [
         "commercial-roof-replacement",
         "flat-roof-replacement",
         "flat-roof-repair"
+      ],
+      "sections": [
+        {
+          "heading": "How we find and fix commercial roof leaks",
+          "paragraphs": [
+            "Water often enters a flat roof a long way from where it shows up inside. We trace a leak by checking the nearest seams, penetrations, flashings, and drains before cutting anything, then repair with materials that match your membrane: heat-welded patches on TPO, adhesive or tape-seamed repairs on EPDM, and compatible patch systems on modified bitumen.",
+            "Mixing incompatible materials is a common reason repairs fail, so we confirm what's on your roof first."
+          ]
+        },
+        {
+          "heading": "Repair, restore, or replace",
+          "paragraphs": [
+            "A repair makes sense when the problem is local and the rest of the membrane is sound. If leaks keep coming back in different places, the membrane is brittle, or the insulation underneath is wet, repairs only buy time.",
+            "We'll tell you plainly when your money is better spent on a coating or a replacement, with numbers for each option."
+          ]
+        }
       ]
     },
     {
@@ -225,12 +273,32 @@
         {
           "q": "Do you handle warranty work for commercial roofs?",
           "a": "Yes — we register all installations with the manufacturer and provide our own workmanship warranty on top."
+        },
+        {
+          "q": "How do I choose between TPO, EPDM, and modified bitumen?",
+          "a": "It depends on the building, roof traffic, budget, and existing system. TPO is a common choice for a reflective surface and heat-welded seams. EPDM has a long record and simple repairs. Modified bitumen is a durable, multi-layer system. We'll recommend one after seeing the roof."
         }
       ],
       "related": [
         "commercial-roof-repair",
         "flat-roof-replacement",
         "flat-roof-repair"
+      ],
+      "sections": [
+        {
+          "heading": "How a commercial roof replacement works",
+          "paragraphs": [
+            "Most projects follow the same sequence. We survey the roof, measure it, and check the deck, then give you a written scope and price. After approval we order materials and schedule around your operations. The crew removes the old system, repairs any damaged deck, installs insulation, then the new membrane, flashings, and edge metal, and finishes with a walkthrough.",
+            "Because commercial roofs sit above working businesses, we plan staging, debris control, and noise around your hours and keep walkways and entrances protected."
+          ]
+        },
+        {
+          "heading": "Tear-off or recover?",
+          "paragraphs": [
+            "A recover installs a new membrane over the existing roof. It can cost less and cause less disruption, but it only works when the existing roof is dry, firmly attached, and within code limits on layers.",
+            "If the insulation is wet or there is already more than one layer, a full tear-off is the right call. We check before we quote, so the scope you see is honest."
+          ]
+        }
       ]
     },
     {
@@ -339,12 +407,32 @@
         {
           "q": "Why pick EPDM over TPO?",
           "a": "EPDM has 30+ years of proven field performance. TPO has better energy efficiency. Both are good options — depends on the building."
+        },
+        {
+          "q": "Is EPDM hard to repair?",
+          "a": "No. Most punctures and seam problems can be repaired with patches and seam tape or adhesive once the area is clean and dry. That repairability is a big part of EPDM's appeal."
         }
       ],
       "related": [
         "commercial-roof-replacement",
         "commercial-roof-repair",
         "flat-roof-replacement"
+      ],
+      "sections": [
+        {
+          "heading": "How EPDM roofs are installed",
+          "paragraphs": [
+            "EPDM comes in very large rubber sheets, so a roof can often be covered with few seams. It is installed fully adhered, mechanically attached, or ballasted with stone, depending on the building and wind exposure.",
+            "Seams are joined with seam tape or adhesive, and flashings at walls, curbs, and penetrations are detailed with matching flashing materials."
+          ]
+        },
+        {
+          "heading": "Where EPDM fits best",
+          "paragraphs": [
+            "EPDM suits low-slope roofs where simple, repairable detail matters: small and mid-size commercial buildings, additions, and garage or porch flat roofs. It has a long record in cold climates and stays flexible through Northeast Ohio's freeze-thaw cycles.",
+            "It is black, so it absorbs heat. A white reflective membrane may suit buildings with heavy cooling loads."
+          ]
+        }
       ]
     },
     {
@@ -364,12 +452,31 @@
         {
           "q": "Can flat roof leaks be permanently repaired?",
           "a": "Yes if the membrane is generally sound. If the membrane has reached end-of-life (TPO 15-20 years, EPDM 20-30), repair is a stopgap and replacement becomes the right call."
+        },
+        {
+          "q": "Can I use roof cement or sealant from a store?",
+          "a": "Roof cement can stop a leak briefly, but it dries and cracks, and it can make a proper repair harder later. We'd rather repair with materials made for your membrane."
         }
       ],
       "related": [
         "commercial-roof-replacement",
         "commercial-roof-repair",
         "flat-roof-replacement"
+      ],
+      "sections": [
+        {
+          "heading": "Common flat roof leak sources",
+          "paragraphs": [
+            "Most flat roof leaks start at seams, around penetrations such as vents, pipes, and HVAC curbs, at wall and parapet flashings, or at a puncture. Ponding water makes every one of those worse, because standing water finds the smallest opening."
+          ]
+        },
+        {
+          "heading": "Fixing the cause, not just the spot",
+          "paragraphs": [
+            "We look for why water is getting in. A patch over a seam does little if a clogged drain keeps water sitting on it for days.",
+            "Where ponding is the real problem, we'll explain the options: clearing or adding drains, tapered insulation, or replacing the low area."
+          ]
+        }
       ]
     },
     {
@@ -389,12 +496,31 @@
         {
           "q": "Can a flat roof have a slope?",
           "a": "Most 'flat' roofs actually have a slight slope (typically 1/4\" per foot) for drainage. True dead-flat roofs are rare and require special detailing."
+        },
+        {
+          "q": "Does a flat roof replacement need a permit?",
+          "a": "Permit requirements for re-roofing vary by community. We'll tell you what your city requires before work starts."
         }
       ],
       "related": [
         "commercial-roof-replacement",
         "commercial-roof-repair",
         "flat-roof-repair"
+      ],
+      "sections": [
+        {
+          "heading": "Choosing a flat roof system",
+          "paragraphs": [
+            "Three systems cover most flat roof replacements. TPO is white, heat-welded, and energy-efficient. EPDM is a durable rubber membrane with a long record in cold climates. Modified bitumen is asphalt-based, built in layers, and tough under foot traffic.",
+            "Which fits depends on the building, the budget, and how the roof is used."
+          ]
+        },
+        {
+          "heading": "Drainage and slope",
+          "paragraphs": [
+            "Flat roofs aren't truly flat. They need slope toward drains or scuppers, usually built in with tapered insulation. Fixing drainage during a replacement is one of the best ways to extend the life of the new roof, so we look at it before we price the job."
+          ]
+        }
       ]
     },
     {
@@ -885,12 +1011,31 @@
         {
           "q": "When would I pick modified bitumen over TPO or EPDM?",
           "a": "When you have an existing asphalt-based roof (built-up roofing) and want a similar-system replacement, or when fire/heat resistance is important."
+        },
+        {
+          "q": "How long does modified bitumen last?",
+          "a": "A well-maintained modified bitumen roof commonly lasts 15 to 25 years, depending on the number of plies, the cap sheet, and how much foot traffic it sees."
         }
       ],
       "related": [
         "commercial-roof-replacement",
         "commercial-roof-repair",
         "flat-roof-replacement"
+      ],
+      "sections": [
+        {
+          "heading": "How modified bitumen is installed",
+          "paragraphs": [
+            "Modified bitumen goes down in two or more layers: a base sheet, then a cap sheet with a granulated surface that protects against sun and weather. Layers are joined with torch-applied heat, hot asphalt, cold adhesive, or self-adhering sheets, depending on the building and fire-safety requirements."
+          ]
+        },
+        {
+          "heading": "Strengths and trade-offs",
+          "paragraphs": [
+            "Multiple layers give redundancy and good resistance to foot traffic and punctures, which suits roofs where rooftop equipment is serviced often.",
+            "The trade-offs are weight, more labor than a single-ply install, and added fire precautions for torch-applied systems. When we recommend it, we explain why it beats TPO or EPDM for your building."
+          ]
+        }
       ]
     },
     {
@@ -1387,12 +1532,31 @@
         {
           "q": "Is TPO better than EPDM?",
           "a": "Different strengths. TPO is white/reflective (energy efficient in summer) and heat-welded (strong seams). EPDM is darker, more flexible, and generally proven in 30+ year applications."
+        },
+        {
+          "q": "What thickness of TPO should I choose?",
+          "a": "For most commercial roofs, 60 mil is a solid balance of cost and durability. 80 mil makes sense where there is regular foot traffic or equipment maintenance. We'll recommend one based on your roof."
         }
       ],
       "related": [
         "commercial-roof-replacement",
         "commercial-roof-repair",
         "flat-roof-replacement"
+      ],
+      "sections": [
+        {
+          "heading": "How TPO roofs are installed",
+          "paragraphs": [
+            "TPO sheets are rolled out over insulation and attached with mechanical fasteners, adhesive, or ballast. Seams are heat-welded with hot air, which fuses the sheets into one continuous membrane.",
+            "Flashings at walls, curbs, and penetrations use TPO flashing materials that are welded the same way."
+          ]
+        },
+        {
+          "heading": "Thickness, color, and energy",
+          "paragraphs": [
+            "TPO comes in several thicknesses, commonly 45, 60, and 80 mil. Thicker membranes cost more but add puncture resistance and service life. The white surface reflects sunlight, which can lower cooling costs on buildings with large flat roofs."
+          ]
+        }
       ]
     },
     {
