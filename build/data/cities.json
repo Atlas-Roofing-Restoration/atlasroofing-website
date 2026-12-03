@@ -16,7 +16,7 @@
         "Tudor Revival homes",
         "ranches"
       ],
-      "commercial_anchor": "Beachwood Community Center",
+      "commercial_anchor": null,
       "wooded": true,
       "specialty_style": "brick Colonials",
       "roofing_concerns": [
@@ -40,7 +40,7 @@
         "1920s-40s Colonials and bungalows",
         "1950s-70s ranches and Capes"
       ],
-      "commercial_anchor": "Bedford Historic District",
+      "commercial_anchor": "historic downtown Bedford",
       "wooded": false,
       "specialty_style": "1920s-40s Colonials and bungalows",
       "roofing_concerns": [
@@ -95,7 +95,8 @@
         "Bentleyville's tree canopy is thick — properties along Chagrin River Road and Solon Road have heavy oak and maple cover, which means leaf load on gutters is a year-round issue and ice dams form fast where shaded eaves stay frozen.",
         "Wooded lot setbacks make crane access for tear-offs more involved than typical suburban jobs, and we plan staging accordingly."
       ],
-      "price_range": "$10,000-$25,000"
+      "price_range": "$10,000-$25,000",
+      "commercial_profile": "residential"
     },
     {
       "slug": "chagrin-falls",
@@ -263,7 +264,8 @@
         "Slate, cedar shake, and copper roofing are common in Gates Mills' historic estates — replacement requires specialty contractors familiar with high-end materials and Hunt Club aesthetic standards.",
         "Riverside properties along the Chagrin face heavier tree debris loads and occasional storm damage from mature canopy fall."
       ],
-      "price_range": "$10,000-$25,000"
+      "price_range": "$10,000-$25,000",
+      "commercial_profile": "residential"
     },
     {
       "slug": "highland-heights",
@@ -311,7 +313,8 @@
         "Estate-scale roofs with slate, cedar shake, and complex copper flashing work require specialty installer expertise — these are not standard architectural shingle jobs.",
         "Heavily wooded properties along the Chagrin River corridor see significant tree debris and occasional fallen-limb damage; regular inspections and tree-line trimming are essential."
       ],
-      "price_range": "$10,000-$25,000"
+      "price_range": "$10,000-$25,000",
+      "commercial_profile": "residential"
     },
     {
       "slug": "lakewood",
@@ -328,7 +331,7 @@
         "Colonial Revival homes",
         "bungalows"
       ],
-      "commercial_anchor": "Beck Center for the Arts",
+      "commercial_anchor": null,
       "wooded": false,
       "specialty_style": "Colonial Revival homes",
       "roofing_concerns": [
@@ -742,7 +745,8 @@
         "South Russell sits in Geauga County's snow belt and gets noticeably more snow load than Cuyahoga County properties, so ice-and-water shield extending up at least three feet from eaves is a non-negotiable on every replacement.",
         "Properties along Bell Road and Chillicothe Road have substantial tree cover, which keeps debris in valleys and makes annual gutter cleanings genuinely necessary, not optional."
       ],
-      "price_range": "$10,000-$25,000"
+      "price_range": "$10,000-$25,000",
+      "commercial_profile": "residential"
     },
     {
       "slug": "university-heights",
@@ -831,7 +835,7 @@
         "Gothic homes",
         "Italianate homes"
       ],
-      "commercial_anchor": "Downtown Willoughby Historic District",
+      "commercial_anchor": "historic downtown Willoughby",
       "wooded": false,
       "specialty_style": null,
       "roofing_concerns": [

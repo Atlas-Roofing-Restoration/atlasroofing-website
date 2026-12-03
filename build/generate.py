@@ -99,7 +99,13 @@ def local_context(city, topic):
                 f"Most homes here date from {era}, and older roofs respond to wind, "
                 f"hail, and ice differently than newer ones.")
     elif cat == "commercial":
-        if city.get("commercial_anchor"):
+        if city.get("commercial_profile") == "residential":
+            paras.append(
+                f"{name} is mostly residential, so commercial roofing work here is occasional: "
+                f"small offices, municipal and institutional buildings, and the flat or low-slope "
+                f"sections found on larger homes and additions. The same membrane systems apply "
+                f"on all of them.")
+        elif city.get("commercial_anchor"):
             paras.append(
                 f"In {name}, our commercial roofing work centers on the {city['commercial_anchor']} area and "
                 f"similar properties &mdash; flat-roof systems (TPO, EPDM) and modified bitumen "
@@ -156,9 +162,12 @@ def local_context(city, topic):
                 f"flashing, decking, and accumulated layer depth; newer homes focus on storm "
                 f"damage and ventilation.")
 
-    for concern in (city.get("roofing_concerns") or [])[:2]:
-        if concern and concern.strip():
-            paras.append(concern.strip())
+    # Residential concerns only on residential topics, and only one per page (rotated by
+    # city + topic) so the same paragraph does not repeat on all 51 pages of a city.
+    concerns = [c.strip() for c in (city.get("roofing_concerns") or []) if c and c.strip()]
+    if concerns and cat != "commercial":
+        h = int(hashlib.md5(f'{city["slug"]}/{topic["slug"]}'.encode()).hexdigest(), 16)
+        paras.append(concerns[h % len(concerns)])
 
     if not paras:
         return ""
@@ -252,6 +261,14 @@ def render_topic(layout, city, topic, topic_names):
                      f'<span class="section-label">{lst["label"]}</span><h2 class="section-h">{fill(lst["heading"], city)}</h2></div>'
                      f'<div style="max-width:780px"><ul class="checklist">{items}</ul></div></div></section>')
 
+    sections_html = ""
+    for i, sec in enumerate(topic.get("sections") or []):
+        body = "".join(f'<p style="{P_STYLE}">{fill(p, city)}</p>' for p in sec["paragraphs"])
+        alt = " section-alt" if i % 2 == 0 else ""
+        sections_html += (f'<section class="section{alt}"><div class="wrap"><div class="section-header">'
+                          f'<h2 class="section-h">{fill(sec["heading"], city)}</h2></div>'
+                          f'<div style="max-width:780px">{body}</div></div></section>\n')
+
     faq_items = "\n".join(
         '<div style="background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:24px;margin-bottom:14px">'
         f'<h3 style="font-size:17px;font-weight:700;color:#111827;margin-bottom:10px">{f["q"]}</h3>'
@@ -283,7 +300,7 @@ def render_topic(layout, city, topic, topic_names):
         '<div class="final-btns"><a href="/contact/" class="btn btn-white">Get Free Inspection</a>'
         '<a href="tel:2168883208" class="btn btn-outline-white">Call (216) 888-3208</a></div></div></section>')
 
-    main = (local_context(city, topic) + "\n" + list_html + "\n" + faq_html + "\n"
+    main = (local_context(city, topic) + "\n" + sections_html + list_html + "\n" + faq_html + "\n"
             + review_html + "\n" + final_html + "\n")
 
     return (layout.replace("{{TITLE}}", fill(topic["title"], city))
