@@ -55,6 +55,16 @@ def schema_tag(obj):
 P_STYLE = 'font-size:15px;color:#374151;line-height:1.85;margin-bottom:16px'
 
 
+def join_list(items):
+    """'a', 'a and b', 'a, b, and c' -- for readable lists in generated sentences."""
+    items = [i for i in items if i]
+    if len(items) <= 1:
+        return "".join(items)
+    if len(items) == 2:
+        return f"{items[0]} and {items[1]}"
+    return f"{', '.join(items[:-1])}, and {items[-1]}"
+
+
 # ── Local Context section (city + topic category specific) ──────────────────
 def local_context(city, topic):
     name = city["name"]
@@ -78,7 +88,7 @@ def local_context(city, topic):
         if styles:
             paras.append(
                 f"Material selection in {name} is informed by the local architecture &mdash; "
-                f"primarily {', '.join(styles[:3])}. The right shingle profile and color makes a real "
+                f"primarily {join_list(styles[:3])}. The right shingle profile and color makes a real "
                 f"difference on these homes.")
     elif cat == "damage":
         if era:
@@ -112,7 +122,7 @@ def local_context(city, topic):
         if styles:
             paras.append(
                 f"Siding work in {name} is informed by the local architecture &mdash; "
-                f"primarily {', '.join(styles[:2])}. Material and color selection should fit what's "
+                f"primarily {join_list(styles[:2])}. Material and color selection should fit what's "
                 f"already common on the street.")
         elif era:
             paras.append(
@@ -173,7 +183,6 @@ def render_topic(layout, city, topic, topic_names):
                     "addressLocality": "Beachwood", "addressRegion": "OH",
                     "postalCode": "44122", "addressCountry": "US"},
         "areaServed": {"@type": "City", "name": full},
-        "aggregateRating": {"@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "60"},
     })
     schema += schema_tag({
         "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [

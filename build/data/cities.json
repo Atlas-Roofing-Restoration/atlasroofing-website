@@ -13,7 +13,7 @@
       ],
       "architectural_styles": [
         "brick Colonials",
-        "Tudor Revivals",
+        "Tudor Revival homes",
         "ranches"
       ],
       "commercial_anchor": "Beachwood Community Center",
@@ -36,12 +36,12 @@
       ],
       "architectural_styles": [
         "century homes (early 1900s)",
-        "1920s-40s colonials and bungalows",
-        "1950s-70s ranches and capes"
+        "1920s-40s Colonials and bungalows",
+        "1950s-70s ranches and Capes"
       ],
       "commercial_anchor": "Bedford Historic District",
       "wooded": false,
-      "specialty_style": "1920s-40s colonials and bungalows",
+      "specialty_style": "1920s-40s Colonials and bungalows",
       "roofing_concerns": [
         "Bedford's historic district along Broadway has true century homes — original wood-shake roofs that were re-roofed multiple times mean tear-offs frequently expose damaged sheathing and original framing that needs evaluation.",
         "The newer 1950s-70s housing on the edges has standard mid-century concerns but is generally simpler work."
@@ -58,13 +58,13 @@
         "Rockside Road"
       ],
       "architectural_styles": [
-        "mid-century ranches and split-levels",
-        "1970s colonials",
-        "light industrial flat-roof buildings"
+        "mid-century ranches",
+        "split-levels",
+        "1970s Colonials"
       ],
       "commercial_anchor": null,
       "wooded": false,
-      "specialty_style": "1970s colonials",
+      "specialty_style": "1970s Colonials",
       "roofing_concerns": [
         "Bedford Heights has a meaningful share of light industrial property along Northfield and Rockside — flat TPO and EPDM systems on warehouse and small-manufacturing buildings make up a significant portion of our work here, alongside the residential ranches and split-levels.",
         "The mid-century split-levels off Solon Road have the multi-elevation rooflines that need ice-and-water shield at every transition, the same pattern we see throughout the southeast Cuyahoga suburbs."
@@ -82,8 +82,8 @@
       ],
       "architectural_styles": [
         "custom contemporaries",
-        "ranch on acreage",
-        "tudor and colonial estates"
+        "ranches on acreage",
+        "Tudor and Colonial estates"
       ],
       "commercial_anchor": null,
       "wooded": true,
@@ -104,13 +104,13 @@
         "East Washington Street"
       ],
       "architectural_styles": [
-        "Victorian",
-        "Greek Revival",
-        "Colonial Revival"
+        "Victorian homes",
+        "Greek Revival homes",
+        "Colonial Revival homes"
       ],
       "commercial_anchor": null,
       "wooded": true,
-      "specialty_style": "Victorian",
+      "specialty_style": "Victorian homes",
       "roofing_concerns": [
         "Many of Chagrin Falls' historic homes have original slate or wood-shake roofs — when these need replacement, matching the historic look while installing a modern long-life system is essential to maintaining property value.",
         "Steep pitches and complex Victorian rooflines with multiple gables, turrets, and intersecting planes are common — flashing detail makes or breaks these jobs."
@@ -129,7 +129,7 @@
       "architectural_styles": [
         "ranches on acreage",
         "custom contemporaries",
-        "1990s colonials"
+        "1990s Colonials"
       ],
       "commercial_anchor": null,
       "wooded": true,
@@ -151,8 +151,8 @@
       ],
       "architectural_styles": [
         "century homes (Victorian, Colonial Revival)",
-        "Cleveland double",
-        "American Foursquare"
+        "Cleveland doubles",
+        "American Foursquares"
       ],
       "commercial_anchor": null,
       "wooded": true,
@@ -173,13 +173,13 @@
         "Taylor Road"
       ],
       "architectural_styles": [
-        "brick Colonial",
-        "Tudor",
-        "Cape Cod"
+        "brick Colonials",
+        "Tudors",
+        "Cape Cods"
       ],
       "commercial_anchor": "Coventry Village shopping district",
       "wooded": false,
-      "specialty_style": "brick Colonial",
+      "specialty_style": "brick Colonials",
       "roofing_concerns": [
         "Most original 1920s-era roofs were replaced once in the 1990s-2000s and are now reaching their second 25-30 year cycle — Cleveland Heights is one of the higher-volume residential roofing markets in Cuyahoga County.",
         "Many brick facades with complex chimneys require careful flashing attention; chimney leaks are a common service call in older Cleveland Heights homes."
@@ -220,12 +220,12 @@
       ],
       "architectural_styles": [
         "postwar Cape Cods and bungalows",
-        "1920s-30s colonials and tudors near Turney",
+        "1920s-30s Colonials and Tudors near Turney",
         "postwar ranches"
       ],
       "commercial_anchor": null,
       "wooded": false,
-      "specialty_style": "1920s-30s colonials and tudors near Turney",
+      "specialty_style": "1920s-30s Colonials and Tudors near Turney",
       "roofing_concerns": [
         "Garfield Heights' housing along Granger and Turney spans 1920s-1960s, so tear-offs vary substantially — the older homes near Turney often have multiple shingle layers over original cedar shake, while the postwar Capes off Granger and Broadway are typically simpler one-or-two-layer tear-offs.",
         "The 1920s-30s tudors near Turney have steep complex roof geometries with deep eaves and multiple dormers where flashing detail matters most."
@@ -242,13 +242,13 @@
         "Chagrin River Road"
       ],
       "architectural_styles": [
-        "Tudor Revival",
-        "English country",
-        "Colonial Revival"
+        "Tudor Revival homes",
+        "English country homes",
+        "Colonial Revival homes"
       ],
       "commercial_anchor": null,
       "wooded": true,
-      "specialty_style": "Tudor Revival",
+      "specialty_style": "Tudor Revival homes",
       "roofing_concerns": [
         "Slate, cedar shake, and copper roofing are common in Gates Mills' historic estates — replacement requires specialty contractors familiar with high-end materials and Hunt Club aesthetic standards.",
         "Riverside properties along the Chagrin face heavier tree debris loads and occasional storm damage from mature canopy fall."
@@ -265,13 +265,13 @@
         "Bishop Road"
       ],
       "architectural_styles": [
-        "1960s-70s colonials",
+        "1960s-70s Colonials",
         "ranches",
-        "newer 1990s-2000s colonials"
+        "newer 1990s-2000s Colonials"
       ],
       "commercial_anchor": null,
       "wooded": false,
-      "specialty_style": "1960s-70s colonials",
+      "specialty_style": "1960s-70s Colonials",
       "roofing_concerns": [
         "Highland Heights' housing skews newer than the inner-ring suburbs to the west — most homes along Wilson Mills, Highland, and Bishop are 1960s-2000s, so tear-offs typically only have one or two layers and decking is generally in good shape.",
         "The 1990s-2000s colonials with steep-pitched roofs and front-facing gables need careful kickout flashing at the wall-roof intersections, which is the most common point of failure we see."
@@ -288,13 +288,13 @@
         "Chagrin River Road"
       ],
       "architectural_styles": [
-        "Colonial Revivals",
+        "Colonial Revival homes",
         "Tudor mansions",
         "English country estates"
       ],
       "commercial_anchor": null,
       "wooded": true,
-      "specialty_style": "Colonial Revivals",
+      "specialty_style": "Colonial Revival homes",
       "roofing_concerns": [
         "Estate-scale roofs with slate, cedar shake, and complex copper flashing work require specialty installer expertise — these are not standard architectural shingle jobs.",
         "Heavily wooded properties along the Chagrin River corridor see significant tree debris and occasional fallen-limb damage; regular inspections and tree-line trimming are essential."
@@ -311,15 +311,16 @@
         "Clifton Boulevard"
       ],
       "architectural_styles": [
-        "Cleveland double",
-        "Colonial Revival",
-        "Bungalow"
+        "Cleveland doubles",
+        "Colonial Revival homes",
+        "bungalows"
       ],
       "commercial_anchor": "Beck Center for the Arts",
       "wooded": false,
-      "specialty_style": "Colonial Revival",
+      "specialty_style": "Colonial Revival homes",
       "roofing_concerns": [
-        "TODO"
+        "Lakewood's housing is some of the oldest we work in. Cleveland doubles, bungalows, and Colonial Revivals built from the 1900s through the 1930s have often been re-roofed more than once, so tear-offs commonly uncover multiple layers, aging decking, and framing that needs to be evaluated before new material goes down.",
+        "Homes sit close together, and Cleveland doubles put two units under one roof. Staging, debris control, and protecting neighboring properties take planning on every job, and flashing at porch roofs, dormers, and chimneys gets extra attention."
       ]
     },
     {
@@ -335,11 +336,11 @@
       "architectural_styles": [
         "mid-century ranches",
         "split-levels",
-        "1960s colonials"
+        "1960s Colonials"
       ],
       "commercial_anchor": null,
       "wooded": false,
-      "specialty_style": "1960s colonials",
+      "specialty_style": "1960s Colonials",
       "roofing_concerns": [
         "Lyndhurst's mid-century ranches along Mayfield Road and Brainard Road have the long, low-pitch rooflines typical of the era — those are exactly the configurations where 3-tab shingles aged out fastest, and most of our Lyndhurst work is replacement on homes still wearing their original or first-replacement asphalt.",
         "The 1960s colonials closer to Legacy Village have more complex roof geometries with multiple dormers, where we focus on flashing detail at every sidewall."
@@ -362,7 +363,7 @@
       ],
       "commercial_anchor": null,
       "wooded": false,
-      "specialty_style": "some 1960s colonials",
+      "specialty_style": "1960s Colonials",
       "roofing_concerns": [
         "Maple Heights is primarily 1940s-60s postwar housing, dense, and most homes are now in their third roof cycle since original construction — the original framing on Cape Cods along Libby and Granger is generally sound but original 2x4 rafters at 24-inch centers are sometimes undersized for modern shingle weight, which we evaluate during tear-off.",
         "Postwar Cape dormers are the recurring leak point — old flashing was often just tarpaper folded, and we strip and rebuild the flashing assembly every time."
@@ -379,13 +380,13 @@
         "Worton Boulevard"
       ],
       "architectural_styles": [
-        "mid-century colonials",
+        "mid-century Colonials",
         "split-levels",
         "ranches"
       ],
       "commercial_anchor": null,
       "wooded": true,
-      "specialty_style": "mid-century colonials",
+      "specialty_style": "mid-century Colonials",
       "roofing_concerns": [
         "Mayfield's housing dates largely to the mid-1900s with newer custom builds added since — most properties are now into their second or third roof cycle.",
         "The southeast estates on multi-acre wooded lots have complex rooflines where flashing detail and decking inspection during tear-off matter most."
@@ -404,11 +405,11 @@
       "architectural_styles": [
         "mid-century ranches",
         "split-levels",
-        "1970s colonials"
+        "1970s Colonials"
       ],
       "commercial_anchor": null,
       "wooded": false,
-      "specialty_style": "1970s colonials",
+      "specialty_style": "1970s Colonials",
       "roofing_concerns": [
         "Mayfield Heights properties along Mayfield Road and SOM Center have the I-271 wind-corridor exposure — wind-driven rain finds gaps that wouldn't matter on a more sheltered site, so we spec ridge-and-eave underlayment more heavily here than in nearby suburbs.",
         "The mid-century split-levels off Lander and Wilson Mills have the multi-elevation rooflines that need ice-and-water shield at every transition."
@@ -425,13 +426,13 @@
         "Jackson Road"
       ],
       "architectural_styles": [
-        "Colonial Revival",
-        "ranch",
-        "contemporary"
+        "Colonial Revival homes",
+        "ranches",
+        "contemporaries"
       ],
       "commercial_anchor": null,
       "wooded": true,
-      "specialty_style": "Colonial Revival",
+      "specialty_style": "Colonial Revival homes",
       "roofing_concerns": [
         "Heavily wooded lots throughout Moreland Hills create persistent valley and gutter debris — gutter guards strongly recommended.",
         "Sloped lots with walkout basements often have multi-elevation rooflines requiring experienced ice-dam prevention work."
@@ -470,13 +471,13 @@
         "York Road"
       ],
       "architectural_styles": [
-        "1970s-80s colonials",
+        "1970s-80s Colonials",
         "split-levels",
         "ranches"
       ],
       "commercial_anchor": null,
       "wooded": true,
-      "specialty_style": "1970s-80s colonials",
+      "specialty_style": "1970s-80s Colonials",
       "roofing_concerns": [
         "North Royalton's median construction year is 1983 — most homes here are into their first or second replacement cycle, where original builder-grade flashing is a recurring failure point.",
         "The wooded southern portion of the city has properties on larger lots where heavy tree canopy creates real gutter loading and ice dam concerns on shaded eaves."
@@ -508,7 +509,7 @@
     {
       "slug": "orange",
       "name": "Orange",
-      "full_name": "Orange, Ohio (Orange Village)",
+      "full_name": "Orange, Ohio",
       "home_era": "1960s through the 1990s",
       "streets": [
         "Lander Road",
@@ -516,13 +517,13 @@
         "Chagrin Boulevard"
       ],
       "architectural_styles": [
-        "Colonial",
-        "Tudor",
-        "ranch"
+        "Colonial homes",
+        "Tudor homes",
+        "ranches"
       ],
       "commercial_anchor": null,
       "wooded": true,
-      "specialty_style": "Colonial",
+      "specialty_style": "Colonial homes",
       "roofing_concerns": [
         "Heavily wooded lots — debris-driven gutter and valley issues are routine.",
         "Many homes are now in their second roof-replacement cycle since original construction."
@@ -564,11 +565,11 @@
       "architectural_styles": [
         "postwar Capes",
         "ranches",
-        "1950s-60s colonials"
+        "1950s-60s Colonials"
       ],
       "commercial_anchor": null,
       "wooded": false,
-      "specialty_style": "1950s-60s colonials",
+      "specialty_style": "1950s-60s Colonials",
       "roofing_concerns": [
         "Parma Heights' housing is overwhelmingly postwar — over 85% of homes in the southwest neighborhood were built between 1945 and 1964 — so tear-offs frequently involve multiple layers.",
         "The Cape Cod and ranch dormer flashing patterns that define this housing era are where we focus the most detail."
@@ -586,8 +587,8 @@
       ],
       "architectural_styles": [
         "luxury Colonials",
-        "French Provincial",
-        "Tudor Revivals"
+        "French Provincial homes",
+        "Tudor Revival homes"
       ],
       "commercial_anchor": "Landerwood Plaza",
       "wooded": true,
@@ -610,11 +611,11 @@
       "architectural_styles": [
         "mid-century ranches",
         "split-levels",
-        "colonials"
+        "Colonials"
       ],
       "commercial_anchor": null,
       "wooded": false,
-      "specialty_style": "colonials",
+      "specialty_style": "Colonials",
       "roofing_concerns": [
         "Richmond Heights' mid-century ranches and split-levels are mostly into their multi-cycle re-roofing era — original flashing and venting are typical replacement points.",
         "The 1960s-70s split-levels along Highland and Richmond Roads have multi-elevation rooflines that need ice-and-water shield at every transition."
@@ -631,13 +632,13 @@
         "Fairmount Boulevard"
       ],
       "architectural_styles": [
-        "English Tudor",
-        "Colonial Revival",
-        "Georgian Revival"
+        "English Tudor homes",
+        "Colonial Revival homes",
+        "Georgian Revival homes"
       ],
       "commercial_anchor": "Van Aken District",
       "wooded": true,
-      "specialty_style": "English Tudor",
+      "specialty_style": "English Tudor homes",
       "roofing_concerns": [
         "Shaker's strict architectural review (the 'Shaker Standard') requires careful materials selection — designer shingles in slate-look profiles or actual slate replacement are common requests, not standard architectural shingles.",
         "Original slate, tile, and wood-shake roofs are still common and require specialty roofing knowledge — most general contractors aren't equipped for proper slate or tile work."
@@ -654,13 +655,13 @@
         "Aurora Road"
       ],
       "architectural_styles": [
-        "1970s-80s colonials",
+        "1970s-80s Colonials",
         "1990s-2000s custom builds",
         "newer luxury contemporaries"
       ],
       "commercial_anchor": "Nestlé R&D Center",
       "wooded": true,
-      "specialty_style": "1970s-80s colonials",
+      "specialty_style": "1970s-80s Colonials",
       "roofing_concerns": [
         "Solon's housing is mostly newer than the inner-ring eastern suburbs — 1970s through current, with substantial 1990s-2010s custom-build inventory in the south and west subdivisions.",
         "The custom builds along Solon Boulevard and the developments off Cannon Road often have steep complex roof geometries with multiple dormers, valleys, and skylights, where we focus heavy detail on every flashing transition."
@@ -677,13 +678,13 @@
         "Warrensville Center Road"
       ],
       "architectural_styles": [
-        "1920s colonial revivals",
-        "1940s-50s capes and bungalows",
-        "some 1960s ranches near Mayfield"
+        "1920s Colonial Revival homes",
+        "1940s-50s Capes and bungalows",
+        "1960s ranches near Mayfield"
       ],
       "commercial_anchor": "Cedar Center South",
       "wooded": false,
-      "specialty_style": "1920s colonial revivals",
+      "specialty_style": "1920s Colonial Revival homes",
       "roofing_concerns": [
         "South Euclid's 1920s-1950s housing stock means we routinely deal with three or four shingle layers during tear-offs, and the older homes along Cedar and Warrensville Center frequently have original cedar shake underneath that has to come off down to the deck.",
         "Cape Cods with front dormers are the city's signature housing type, and the dormer sidewall flashing is consistently where we find old roof leaks."
@@ -723,13 +724,13 @@
         "Fairmount Boulevard"
       ],
       "architectural_styles": [
-        "1920s tudor and colonial revivals",
-        "1940s-50s capes and bungalows",
-        "some larger center-hall colonials near Fairmount"
+        "1920s Tudor and Colonial Revival homes",
+        "1940s-50s Capes and bungalows",
+        "larger center-hall Colonials near Fairmount"
       ],
       "commercial_anchor": "Cedar Center",
       "wooded": false,
-      "specialty_style": "1920s tudor and colonial revivals",
+      "specialty_style": "1920s Tudor and Colonial Revival homes",
       "roofing_concerns": [
         "University Heights' housing stock is concentrated in 1920s-1950s, so most homes are now on their third or fourth roof — the original tongue-and-groove decking we find on tear-offs along Cedar Road and Warrensville Center is often warped at the eaves and needs partial sheathing replacement.",
         "Steeper-pitched 1920s tudors near John Carroll have complex valley intersections that need careful step-flashing detail at every dormer transition."
@@ -792,9 +793,9 @@
         "Vine Street"
       ],
       "architectural_styles": [
-        "Greek Revival",
-        "Gothic",
-        "Italianate"
+        "Greek Revival homes",
+        "Gothic homes",
+        "Italianate homes"
       ],
       "commercial_anchor": "Downtown Willoughby Historic District",
       "wooded": false,
@@ -816,12 +817,12 @@
       ],
       "architectural_styles": [
         "mid-century ranches",
-        "1970s-90s colonials",
+        "1970s-90s Colonials",
         "newer custom homes"
       ],
       "commercial_anchor": null,
       "wooded": true,
-      "specialty_style": "1970s-90s colonials",
+      "specialty_style": "1970s-90s Colonials",
       "roofing_concerns": [
         "Willoughby Hills' wooded character and larger lots create ongoing gutter loading and ice dam concerns on shaded eaves — gutter guards and heavier ice-and-water shield are routine specs here.",
         "The mix of mid-century to newer custom homes means tear-off patterns vary widely from property to property."
@@ -837,8 +838,7 @@
         "Brainard Road"
       ],
       "architectural_styles": [
-        "mid-century commercial",
-        "small residential bungalows"
+        "small bungalows"
       ],
       "commercial_anchor": null,
       "wooded": false,
