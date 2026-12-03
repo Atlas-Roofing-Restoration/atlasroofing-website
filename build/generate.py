@@ -14,6 +14,7 @@ Run locally:   python3 build/generate.py
 Netlify runs the same command on every deploy (see netlify.toml).
 Standard library only — no installs needed.
 """
+import hashlib
 import html
 import json
 import os
@@ -168,6 +169,40 @@ def local_context(city, topic):
 
 
 # ── topic page ───────────────────────────────────────────────────────────────
+GOOGLE_PROFILE_URL = "https://maps.app.goo.gl/kZofAKXi7w72bpZaA"
+
+# Which review tags suit which topic category (first match wins, then "general").
+CATEGORY_TAGS = {
+    "material": ["replacement"],
+    "commercial": ["multi-family", "general"],
+    "damage": ["storm", "leak", "ice dam", "repair"],
+    "gutter": ["gutters", "ice dam"],
+    "core": ["replacement", "repair", "inspection"],
+    "inspection": ["inspection"],
+    "specialty": ["multi-family", "general"],
+    "insurance": ["insurance"],
+    "siding": ["general", "insurance"],
+}
+TOPIC_TAGS = {  # more specific than category
+    "ice-dam-prevention": ["ice dam"], "ice-dam-removal": ["ice dam"],
+    "leaking-roof-repair": ["leak"],
+    "hail-damage-insurance-claim": ["insurance"], "insurance-claim-roof-replacement": ["insurance"],
+    "roof-repair": ["repair"], "emergency-roof-repair": ["storm", "repair"],
+    "free-roof-inspection": ["inspection"], "roof-inspection": ["inspection"],
+    "roof-replacement": ["replacement"],
+}
+
+
+def pick_review(city, topic):
+    """Deterministic: the same city+topic always gets the same review, tag-matched when possible."""
+    reviews = load("reviews.json")["reviews"]
+    want = TOPIC_TAGS.get(topic["slug"]) or CATEGORY_TAGS.get(topic["category"], [])
+    pool = [r for r in reviews if set(r["tags"]) & set(want)] or \
+           [r for r in reviews if "general" in r["tags"]] or reviews
+    h = int(hashlib.md5(f'{city["slug"]}/{topic["slug"]}'.encode()).hexdigest(), 16)
+    return pool[h % len(pool)]
+
+
 def render_topic(layout, city, topic, topic_names):
     slug, name, full = city["slug"], city["name"], city["full_name"]
     tname = topic["name"]
@@ -228,12 +263,15 @@ def render_topic(layout, city, topic, topic_names):
         f'<a href="/oh/{slug}/{r}/" style="display:inline-block;background:#fff;border:2px solid var(--border);'
         f'border-radius:100px;padding:8px 18px;font-size:13px;font-weight:600;color:var(--dark);margin:4px">{topic_names[r]}</a>'
         for r in topic["related"])
+    review = pick_review(city, topic)
     review_html = (
         '<section class="section section-alt"><div class="wrap"><div style="display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:start">'
         '<div class="review-box"><div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>'
-        '<p class="review-text">"Appreciate their quick and professional work. They kept me up to date, communicated well, '
-        'and left a clean job site. Would absolutely recommend Atlas to anyone looking for a reliable roofer."</p>'
-        '<div class="review-author">Tawn K.</div><div class="review-source">Northeast Ohio &middot; Google Review</div></div>'
+        f'<p class="review-text">&ldquo;{html.escape(review["text"], quote=False)}&rdquo;</p>'
+        f'<div class="review-author">{html.escape(review["name"])}</div>'
+        f'<div class="review-source">{html.escape(review["location"])} &middot; Google Review</div>'
+        f'<p style="margin-top:12px"><a href="{GOOGLE_PROFILE_URL}" target="_blank" rel="noopener" '
+        'style="font-size:13px;font-weight:700;color:var(--blue)">Read our reviews on Google &rarr;</a></p></div>'
         f'<div><p class="section-label">Related Services in {name}</p><div style="margin-top:8px">{related}</div>'
         f'<p style="margin-top:16px"><a href="/oh/{slug}/" style="font-size:14px;font-weight:700;color:var(--blue)">'
         f'&larr; View all services in {name}</a></p></div></div></div></section>')
