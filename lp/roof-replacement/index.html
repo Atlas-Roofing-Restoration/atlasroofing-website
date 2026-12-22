@@ -122,6 +122,9 @@ button { font-family: inherit; cursor: pointer; }
 .hero-cta-row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
 .hero-tel { display: inline-flex; align-items: center; gap: 12px; background: var(--green); color: #fff; padding: 16px 26px; border-radius: var(--r); font-weight: 800; font-size: 18px; transition: all 0.2s; }
 .hero-tel:hover { background: var(--green-dk); transform: translateY(-2px); box-shadow: 0 12px 30px rgba(101, 196, 123, 0.4); }
+.hero-text { display: inline-flex; align-items: center; gap: 12px; background: rgba(255,255,255,0.1); border: 1.5px solid rgba(255,255,255,0.35); color: #fff; padding: 14.5px 24px; border-radius: var(--r); font-weight: 800; font-size: 18px; transition: all 0.2s; }
+.hero-text:hover { background: rgba(255,255,255,0.18); border-color: #fff; transform: translateY(-2px); }
+.form-optional { font-weight: 500; opacity: 0.6; font-size: 0.9em; }
 .hero-tel-icon { width: 32px; height: 32px; background: rgba(255,255,255,0.2); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 16px; }
 .hero-or { color: rgba(255,255,255,0.5); font-size: 14px; font-weight: 600; padding: 0 6px; }
 .hero-scroll-link { color: rgba(255,255,255,0.85); font-size: 14px; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
@@ -299,6 +302,10 @@ section { padding: 80px 0; }
           <span class="hero-tel-icon">📞</span>
           (216) 888-3208
         </a>
+        <a href="sms:+12168883208" class="hero-text">
+          <span class="hero-tel-icon">💬</span>
+          Text Us
+        </a>
       </div>
     </div>
 
@@ -325,26 +332,13 @@ section { padding: 80px 0; }
           </div>
 
           <div class="form-field">
-            <label for="address">Property Address</label>
-            <input id="address" name="address" type="text" required autocomplete="street-address" placeholder="123 Main St, Beachwood OH">
+            <label for="address">Property Address <span class="form-optional">(optional)</span></label>
+            <input id="address" name="address" type="text" autocomplete="street-address" placeholder="123 Main St, Beachwood OH">
           </div>
 
-          <div class="form-row-2">
-            <div class="form-field">
-              <label for="email">Email</label>
-              <input id="email" name="email" type="email" required autocomplete="email" placeholder="you@example.com">
-            </div>
-            <div class="form-field">
-              <label for="age">Roof Age</label>
-              <select id="age" name="roof_age">
-                <option value="">Select...</option>
-                <option value="under-10">Under 10 years</option>
-                <option value="10-20">10–20 years</option>
-                <option value="20-30">20–30 years</option>
-                <option value="30+">30+ years</option>
-                <option value="unsure">Not sure</option>
-              </select>
-            </div>
+          <div class="form-field">
+            <label for="email">Email <span class="form-optional">(optional)</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com">
           </div>
 
           <button type="submit" class="form-submit">
@@ -557,6 +551,9 @@ section { padding: 80px 0; }
     <div class="cta-final-row">
       <a href="tel:+12168883208" class="cta-final-btn-primary">
         📞 (216) 888-3208
+      </a>
+      <a href="sms:+12168883208" class="cta-final-btn-secondary">
+        💬 Text Us
       </a>
       <a href="#quote" class="cta-final-btn-secondary">
         Or request online &rarr;
